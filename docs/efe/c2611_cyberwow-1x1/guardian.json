@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-24T20:35:33.240Z",
+  "ti_modificado": "2026-12-24T20:31:27.000Z",
+  "ti_via": "directo",
+  "productos": 15948,
+  "cambios": 63,
+  "entraron": 1,
+  "salieron": 1,
+  "con_marco": 15887,
+  "muestra": [
+   "GCSTBS5004053",
+   "GT33WPP",
+   "G24 STEEL GREY",
+   "G34 BLACK BEAUT",
+   "MYWY3BE/A",
+   "14PRO+BLACK",
+   "SM-R530NZWALTA",
+   "SM-R630NZWALTA",
+   "SM-A165MZKFLTP",
+   "SM-A366ELVALTP",
+   "SM-A366ELVFLTP",
+   "SM-A366EZKALTP",
+   "SM-A366EZKFLTP",
+   "SM-A566ELIBLTP",
+   "SM-A566EZKBLTP",
+   "SM-A566EZKFLTP",
+   "50IBLACK",
+   "50IGREY",
+   "HOT50BLACK",
+   "HOT50GREY"
+  ]
+ },
+ {
   "cuando": "2026-12-24T20:20:33.616Z",
   "ti_modificado": "2026-12-24T19:28:36.000Z",
   "ti_via": "directo",
