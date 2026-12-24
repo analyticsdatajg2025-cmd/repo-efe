@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-24T21:35:36.057Z",
+  "ti_modificado": "2026-12-24T21:24:02.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 2,
+  "entraron": 4,
+  "salieron": 2,
+  "con_marco": 15946,
+  "muestra": [
+   "27899/601",
+   "CH45PLUS"
+  ]
+ },
+ {
   "cuando": "2026-12-24T21:20:31.308Z",
   "ti_modificado": "2026-12-24T20:31:27.000Z",
   "ti_via": "directo",
