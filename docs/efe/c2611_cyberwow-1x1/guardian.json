@@ -1,5 +1,29 @@
 [
  {
+  "cuando": "2026-12-24T16:31:11.956Z",
+  "ti_modificado": "2026-12-24T16:28:48.000Z",
+  "ti_via": "directo",
+  "productos": 15930,
+  "cambios": 12,
+  "entraron": 10,
+  "salieron": 14,
+  "con_marco": 15914,
+  "muestra": [
+   "RI-769",
+   "4896 PG NE BORD",
+   "ERD090G2HWB",
+   "MTP03BE/A",
+   "MTP43BE/A",
+   "MG6J4BE/A",
+   "MG6K4BE/A",
+   "MG6M4BE/A",
+   "POGKCW20040",
+   "CFI-2115A",
+   "TH-AF40DNV",
+   "CI-220IBL"
+  ]
+ },
+ {
   "cuando": "2026-12-24T15:57:10.824Z",
   "ti_modificado": "2026-12-24T15:15:41.000Z",
   "ti_via": "nube",
