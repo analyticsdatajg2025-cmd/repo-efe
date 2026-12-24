@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-24T23:36:05.922Z",
+  "ti_modificado": "2026-12-24T23:16:09.000Z",
+  "ti_via": "nube",
+  "productos": 15949,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-24T23:20:30.192Z",
   "ti_modificado": "2026-12-24T23:16:09.000Z",
   "ti_via": "directo",
