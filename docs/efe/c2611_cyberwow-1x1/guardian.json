@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-25T21:35:30.913Z",
+  "ti_modificado": "2026-12-25T21:30:04.000Z",
+  "ti_via": "directo",
+  "productos": 15941,
+  "cambios": 1,
+  "entraron": 1,
+  "salieron": 1,
+  "con_marco": 15940,
+  "muestra": [
+   "CHMHM316PHVLB0"
+  ]
+ },
+ {
   "cuando": "2026-12-25T21:20:48.072Z",
   "ti_modificado": "2026-12-25T20:39:43.000Z",
   "ti_via": "directo",
