@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-25T01:35:39.858Z",
+  "ti_modificado": "2026-12-25T01:26:48.000Z",
+  "ti_via": "directo",
+  "productos": 15944,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15944,
+  "muestra": [
+   "RT38DG6730B1PE",
+   "HYRF302NF"
+  ]
+ },
+ {
   "cuando": "2026-12-25T01:20:31.271Z",
   "ti_modificado": "2026-12-25T00:34:49.000Z",
   "ti_via": "directo",
