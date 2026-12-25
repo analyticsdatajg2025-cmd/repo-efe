@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-25T22:35:44.610Z",
+  "ti_modificado": "2026-12-25T22:27:15.000Z",
+  "ti_via": "directo",
+  "productos": 15940,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15940,
+  "muestra": [
+   "RS3P558NM11"
+  ]
+ },
+ {
   "cuando": "2026-12-25T22:20:32.198Z",
   "ti_modificado": "2026-12-25T21:30:04.000Z",
   "ti_via": "directo",
