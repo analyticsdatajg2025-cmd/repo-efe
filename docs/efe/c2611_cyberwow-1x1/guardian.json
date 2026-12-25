@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-25T02:35:29.872Z",
+  "ti_modificado": "2026-12-25T02:24:33.000Z",
+  "ti_via": "directo",
+  "productos": 15941,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 3,
+  "con_marco": 15941,
+  "muestra": [
+   "WT22PBTXST"
+  ]
+ },
+ {
   "cuando": "2026-12-25T02:21:02.814Z",
   "ti_modificado": "2026-12-25T01:26:48.000Z",
   "ti_via": "nube",
