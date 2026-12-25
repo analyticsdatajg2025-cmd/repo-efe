@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-25T04:35:32.314Z",
+  "ti_modificado": "2026-12-25T04:26:09.000Z",
+  "ti_via": "directo",
+  "productos": 15940,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15940,
+  "muestra": [
+   "WT19OBVTB",
+   "EFH20S2P5AW"
+  ]
+ },
+ {
   "cuando": "2026-12-25T04:20:31.194Z",
   "ti_modificado": "2026-12-25T03:23:31.000Z",
   "ti_via": "directo",
