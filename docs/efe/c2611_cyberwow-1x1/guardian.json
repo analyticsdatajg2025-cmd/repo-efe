@@ -1,5 +1,20 @@
 [
  {
+  "cuando": "2026-12-25T18:35:30.037Z",
+  "ti_modificado": "2026-12-25T18:33:04.000Z",
+  "ti_via": "directo",
+  "productos": 15944,
+  "cambios": 3,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15944,
+  "muestra": [
+   "15-FD2350LA",
+   "EFH20S2P5AW",
+   "UN65M80HAGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-25T18:20:53.116Z",
   "ti_modificado": "2026-12-25T17:21:34.000Z",
   "ti_via": "directo",
