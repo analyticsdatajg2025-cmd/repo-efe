@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-25T23:20:50.451Z",
+  "ti_modificado": "2026-12-25T23:16:00.000Z",
+  "ti_via": "directo",
+  "productos": 15939,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15939,
+  "muestra": [
+   "RT35DG5720S9PE"
+  ]
+ },
+ {
   "cuando": "2026-12-25T23:05:34.475Z",
   "ti_modificado": "2026-12-25T22:27:15.000Z",
   "ti_via": "directo",
