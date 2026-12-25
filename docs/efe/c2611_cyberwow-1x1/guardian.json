@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-25T16:35:30.065Z",
+  "ti_modificado": "2026-12-25T16:27:18.000Z",
+  "ti_via": "directo",
+  "productos": 15948,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15948,
+  "muestra": [
+   "VE453"
+  ]
+ },
+ {
   "cuando": "2026-12-25T16:20:28.653Z",
   "ti_modificado": "2026-12-25T15:18:17.000Z",
   "ti_via": "directo",
