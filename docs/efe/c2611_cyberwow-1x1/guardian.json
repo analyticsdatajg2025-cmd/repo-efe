@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-25T05:50:27.934Z",
+  "ti_modificado": "2026-12-25T05:45:01.000Z",
+  "ti_via": "directo",
+  "productos": 15943,
+  "cambios": 24,
+  "entraron": 3,
+  "salieron": 0,
+  "con_marco": 15921,
+  "muestra": [
+   "CO360B-M",
+   "V2000 BORD",
+   "CHDHX-121-RW",
+   "WD11PVC3S6",
+   "REINV263NFSD-M",
+   "HYLED5529QG",
+   "HYLED3259QG",
+   "HYLED4326QG",
+   "HYLED6513QG",
+   "HYLED7007QG",
+   "HYRF1252F",
+   "HYLED5030QG",
+   "GALA10",
+   "CDCULINARIA9",
+   "CX-FANA2070",
+   "HYLED5027QFG",
+   "HYLED5813QG",
+   "HYLED7503QMG",
+   "HYLED6005QG",
+   "BEE-S-KB5AA"
+  ]
+ },
+ {
   "cuando": "2026-12-25T05:35:31.011Z",
   "ti_modificado": "2026-12-25T04:26:09.000Z",
   "ti_via": "directo",
