@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-25T03:35:49.142Z",
+  "ti_modificado": "2026-12-25T03:23:31.000Z",
+  "ti_via": "directo",
+  "productos": 15940,
+  "cambios": 2,
+  "entraron": 1,
+  "salieron": 2,
+  "con_marco": 15939,
+  "muestra": [
+   "WT19OBVTB",
+   "ERS53F2P5CB"
+  ]
+ },
+ {
   "cuando": "2026-12-25T03:20:32.206Z",
   "ti_modificado": "2026-12-25T02:24:33.000Z",
   "ti_via": "directo",
