@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-26T02:35:30.702Z",
+  "ti_modificado": "2026-12-26T02:26:40.000Z",
+  "ti_via": "directo",
+  "productos": 15937,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15937,
+  "muestra": [
+   "MT09CDBWCC32EC1"
+  ]
+ },
+ {
   "cuando": "2026-12-26T02:20:30.606Z",
   "ti_modificado": "2026-12-26T01:14:33.000Z",
   "ti_via": "directo",
