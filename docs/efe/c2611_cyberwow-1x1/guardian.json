@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-26T20:20:32.833Z",
+  "ti_modificado": "2026-12-26T19:32:34.000Z",
+  "ti_via": "directo",
+  "productos": 15926,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-26T20:05:32.628Z",
   "ti_modificado": "2026-12-26T19:32:34.000Z",
   "ti_via": "directo",
@@ -1672,12 +1679,5 @@
    "RE180LFS-H",
    "GT29WPY"
   ]
- },
- {
-  "cuando": "2026-12-24T19:20:29.356Z",
-  "ti_modificado": "2026-12-24T18:40:44.000Z",
-  "ti_via": "directo",
-  "productos": 15948,
-  "cambios": 0
  }
 ]
