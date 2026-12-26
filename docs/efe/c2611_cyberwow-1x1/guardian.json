@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-26T18:35:28.652Z",
+  "ti_modificado": "2026-12-26T18:19:36.000Z",
+  "ti_via": "directo",
+  "productos": 15931,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-26T18:20:46.448Z",
   "ti_modificado": "2026-12-26T18:19:36.000Z",
   "ti_via": "directo",
@@ -1690,12 +1697,5 @@
    "TH-AF40DNV",
    "CI-220IBL"
   ]
- },
- {
-  "cuando": "2026-12-24T15:57:10.824Z",
-  "ti_modificado": "2026-12-24T15:15:41.000Z",
-  "ti_via": "nube",
-  "productos": 15934,
-  "cambios": 0
  }
 ]
