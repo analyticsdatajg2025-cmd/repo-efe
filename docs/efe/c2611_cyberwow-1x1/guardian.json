@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-26T19:50:32.874Z",
+  "ti_modificado": "2026-12-26T19:32:34.000Z",
+  "ti_via": "directo",
+  "productos": 15926,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-26T19:35:44.695Z",
   "ti_modificado": "2026-12-26T19:32:34.000Z",
   "ti_via": "directo",
@@ -1672,23 +1679,5 @@
   "ti_via": "directo",
   "productos": 15948,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-24T18:50:30.097Z",
-  "ti_modificado": "2026-12-24T18:40:44.000Z",
-  "ti_via": "directo",
-  "productos": 15948,
-  "cambios": 6,
-  "entraron": 4,
-  "salieron": 5,
-  "con_marco": 15944,
-  "muestra": [
-   "GT31WPP",
-   "GS66SDP",
-   "32S55",
-   "S25UL-512BLACK",
-   "CH50PLUS",
-   "UN55U8000HGXPE"
-  ]
  }
 ]
