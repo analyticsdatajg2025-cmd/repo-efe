@@ -1,5 +1,23 @@
 [
  {
+  "cuando": "2026-12-26T18:20:46.448Z",
+  "ti_modificado": "2026-12-26T18:19:36.000Z",
+  "ti_via": "directo",
+  "productos": 15931,
+  "cambios": 6,
+  "entraron": 2,
+  "salieron": 3,
+  "con_marco": 15929,
+  "muestra": [
+   "MH-40",
+   "CO360B-M",
+   "WT25PBVS6",
+   "65U65",
+   "CMP6030FX1",
+   "MSD480LMRPS0"
+  ]
+ },
+ {
   "cuando": "2026-12-26T18:05:29.940Z",
   "ti_modificado": "2026-12-26T16:45:48.000Z",
   "ti_via": "directo",
