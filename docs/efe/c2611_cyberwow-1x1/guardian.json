@@ -1,5 +1,16 @@
 [
  {
+  "cuando": "2026-12-26T22:35:28.934Z",
+  "ti_modificado": "2026-12-26T22:30:23.000Z",
+  "ti_via": "directo",
+  "productos": 15924,
+  "cambios": 0,
+  "entraron": 5,
+  "salieron": 2,
+  "con_marco": 15919,
+  "muestra": []
+ },
+ {
   "cuando": "2026-12-26T22:20:38.682Z",
   "ti_modificado": "2026-12-26T21:53:24.000Z",
   "ti_via": "directo",
@@ -1636,19 +1647,5 @@
   "ti_via": "directo",
   "productos": 15950,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-24T21:35:36.057Z",
-  "ti_modificado": "2026-12-24T21:24:02.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 2,
-  "entraron": 4,
-  "salieron": 2,
-  "con_marco": 15946,
-  "muestra": [
-   "27899/601",
-   "CH45PLUS"
-  ]
  }
 ]
