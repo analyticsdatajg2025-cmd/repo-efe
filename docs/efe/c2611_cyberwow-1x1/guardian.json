@@ -1,5 +1,26 @@
 [
  {
+  "cuando": "2026-12-26T16:50:31.865Z",
+  "ti_modificado": "2026-12-26T16:45:48.000Z",
+  "ti_via": "directo",
+  "productos": 15932,
+  "cambios": 9,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15932,
+  "muestra": [
+   "WA17CG6441BVPE",
+   "GS66SXN",
+   "JBLWAVEBEAMBK",
+   "CKSTRCB10DFSKE",
+   "UN55M70HAGXPE",
+   "PE9359170A",
+   "17TPROBLACK+BDL",
+   "COMBO IMACO4LA",
+   "SMX100022526"
+  ]
+ },
+ {
   "cuando": "2026-12-26T16:35:33.477Z",
   "ti_modificado": "2026-12-26T15:28:57.000Z",
   "ti_via": "directo",
