@@ -1,5 +1,22 @@
 [
  {
+  "cuando": "2026-12-26T19:35:44.695Z",
+  "ti_modificado": "2026-12-26T19:32:34.000Z",
+  "ti_via": "directo",
+  "productos": 15926,
+  "cambios": 5,
+  "entraron": 2,
+  "salieron": 7,
+  "con_marco": 15924,
+  "muestra": [
+   "CO250B-M",
+   "S1663 NE BORD",
+   "28299/011",
+   "VT38SPYC",
+   "N17PRO5GBLK+BUN"
+  ]
+ },
+ {
   "cuando": "2026-12-26T19:20:28.630Z",
   "ti_modificado": "2026-12-26T18:19:36.000Z",
   "ti_via": "directo",
@@ -1673,12 +1690,5 @@
    "CH50PLUS",
    "UN55U8000HGXPE"
   ]
- },
- {
-  "cuando": "2026-12-24T18:35:30.516Z",
-  "ti_modificado": "2026-12-24T17:52:59.000Z",
-  "ti_via": "directo",
-  "productos": 15949,
-  "cambios": 0
  }
 ]
