@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-26T00:50:30.141Z",
+  "ti_modificado": "2026-12-26T00:35:49.000Z",
+  "ti_via": "directo",
+  "productos": 15938,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15938,
+  "muestra": [
+   "ERS45F2P5EB",
+   "GB30MPM"
+  ]
+ },
+ {
   "cuando": "2026-12-26T00:35:34.206Z",
   "ti_modificado": "2026-12-25T23:16:00.000Z",
   "ti_via": "directo",
