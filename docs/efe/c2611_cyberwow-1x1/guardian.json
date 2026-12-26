@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-26T21:20:44.761Z",
+  "ti_modificado": "2026-12-26T20:53:49.000Z",
+  "ti_via": "directo",
+  "productos": 15923,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-26T21:05:49.030Z",
   "ti_modificado": "2026-12-26T20:53:49.000Z",
   "ti_via": "directo",
@@ -1664,12 +1671,5 @@
    "HOT50BLACK",
    "HOT50GREY"
   ]
- },
- {
-  "cuando": "2026-12-24T20:20:33.616Z",
-  "ti_modificado": "2026-12-24T19:28:36.000Z",
-  "ti_via": "directo",
-  "productos": 15948,
-  "cambios": 0
  }
 ]
