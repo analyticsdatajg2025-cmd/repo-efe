@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-27T20:35:38.118Z",
+  "ti_modificado": "2026-12-27T20:30:09.000Z",
+  "ti_via": "directo",
+  "productos": 15956,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15956,
+  "muestra": [
+   "UN50M60HAGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-27T20:20:29.724Z",
   "ti_modificado": "2026-12-27T19:29:29.000Z",
   "ti_via": "directo",
@@ -1624,13 +1637,6 @@
  },
  {
   "cuando": "2026-12-25T20:05:28.263Z",
-  "ti_modificado": "2026-12-25T19:15:29.000Z",
-  "ti_via": "directo",
-  "productos": 15943,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-25T19:50:29.247Z",
   "ti_modificado": "2026-12-25T19:15:29.000Z",
   "ti_via": "directo",
   "productos": 15943,
