@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T14:05:32.672Z",
+  "ti_modificado": "2026-12-27T13:31:06.000Z",
+  "ti_via": "directo",
+  "productos": 15957,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T13:50:35.661Z",
   "ti_modificado": "2026-12-27T13:31:06.000Z",
   "ti_via": "directo",
@@ -1625,12 +1632,5 @@
    "CH45PLUS",
    "EFH42S2P5AW"
   ]
- },
- {
-  "cuando": "2026-12-25T13:50:29.267Z",
-  "ti_modificado": "2026-12-25T05:45:01.000Z",
-  "ti_via": "directo",
-  "productos": 15943,
-  "cambios": 0
  }
 ]
