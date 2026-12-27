@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-27T18:35:33.863Z",
+  "ti_modificado": "2026-12-27T18:34:42.000Z",
+  "ti_via": "directo",
+  "productos": 15959,
+  "cambios": 2,
+  "entraron": 3,
+  "salieron": 1,
+  "con_marco": 15956,
+  "muestra": [
+   "RT38DG6730S9PE",
+   "PS19624152"
+  ]
+ },
+ {
   "cuando": "2026-12-27T18:20:33.062Z",
   "ti_modificado": "2026-12-27T17:40:29.000Z",
   "ti_via": "directo",
@@ -1621,13 +1635,6 @@
  },
  {
   "cuando": "2026-12-25T18:05:30.395Z",
-  "ti_modificado": "2026-12-25T17:21:34.000Z",
-  "ti_via": "directo",
-  "productos": 15946,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-25T17:50:36.009Z",
   "ti_modificado": "2026-12-25T17:21:34.000Z",
   "ti_via": "directo",
   "productos": 15946,
