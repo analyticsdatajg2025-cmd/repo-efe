@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T05:20:28.917Z",
+  "ti_modificado": "2026-12-27T04:15:46.000Z",
+  "ti_via": "directo",
+  "productos": 15953,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T05:05:32.800Z",
   "ti_modificado": "2026-12-27T04:15:46.000Z",
   "ti_via": "directo",
@@ -1634,19 +1641,5 @@
   "ti_via": "directo",
   "productos": 15940,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T04:35:32.314Z",
-  "ti_modificado": "2026-12-25T04:26:09.000Z",
-  "ti_via": "directo",
-  "productos": 15940,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 15940,
-  "muestra": [
-   "WT19OBVTB",
-   "EFH20S2P5AW"
-  ]
  }
 ]
