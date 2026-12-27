@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T23:35:36.196Z",
+  "ti_modificado": "2026-12-27T22:49:15.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T23:22:52.590Z",
   "ti_modificado": "2026-12-27T22:49:15.000Z",
   "ti_via": "nube",
@@ -1633,18 +1640,5 @@
   "ti_via": "directo",
   "productos": 15940,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T22:35:44.610Z",
-  "ti_modificado": "2026-12-25T22:27:15.000Z",
-  "ti_via": "directo",
-  "productos": 15940,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 1,
-  "con_marco": 15940,
-  "muestra": [
-   "RS3P558NM11"
-  ]
  }
 ]
