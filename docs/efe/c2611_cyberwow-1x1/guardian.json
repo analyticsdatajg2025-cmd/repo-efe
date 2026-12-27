@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-27T04:20:59.072Z",
+  "ti_modificado": "2026-12-27T04:15:46.000Z",
+  "ti_via": "nube",
+  "productos": 15953,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15953,
+  "muestra": [
+   "MOTOG17BLUE2",
+   "5109CCTT"
+  ]
+ },
+ {
   "cuando": "2026-12-27T04:05:37.238Z",
   "ti_modificado": "2026-12-27T03:26:48.000Z",
   "ti_via": "nube",
@@ -1634,19 +1648,5 @@
   "ti_via": "directo",
   "productos": 15940,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T03:35:49.142Z",
-  "ti_modificado": "2026-12-25T03:23:31.000Z",
-  "ti_via": "directo",
-  "productos": 15940,
-  "cambios": 2,
-  "entraron": 1,
-  "salieron": 2,
-  "con_marco": 15939,
-  "muestra": [
-   "WT19OBVTB",
-   "ERS53F2P5CB"
-  ]
  }
 ]
