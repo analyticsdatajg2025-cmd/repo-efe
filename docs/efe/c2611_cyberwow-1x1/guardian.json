@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T14:20:28.021Z",
+  "ti_modificado": "2026-12-27T13:31:06.000Z",
+  "ti_via": "directo",
+  "productos": 15957,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T14:05:32.672Z",
   "ti_modificado": "2026-12-27T13:31:06.000Z",
   "ti_via": "directo",
@@ -1612,25 +1619,5 @@
   "ti_via": "directo",
   "productos": 15947,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T14:05:27.792Z",
-  "ti_modificado": "2026-12-25T14:00:22.000Z",
-  "ti_via": "directo",
-  "productos": 15947,
-  "cambios": 8,
-  "entraron": 4,
-  "salieron": 0,
-  "con_marco": 15943,
-  "muestra": [
-   "WT25PBVS6",
-   "GS66SDP",
-   "JBLWAVEBEAMBK",
-   "ERS45F2P5EB",
-   "PE9359170A",
-   "CX-FANA2070",
-   "CH45PLUS",
-   "EFH42S2P5AW"
-  ]
  }
 ]
