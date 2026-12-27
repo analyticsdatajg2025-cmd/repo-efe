@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-27T22:50:32.335Z",
+  "ti_modificado": "2026-12-27T22:49:15.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 2,
+  "entraron": 3,
+  "salieron": 5,
+  "con_marco": 15947,
+  "muestra": [
+   "EWIW13F2USVG",
+   "SM-A576BDBNLTP"
+  ]
+ },
+ {
   "cuando": "2026-12-27T22:35:27.414Z",
   "ti_modificado": "2026-12-27T21:26:52.000Z",
   "ti_via": "directo",
@@ -1628,13 +1642,6 @@
  },
  {
   "cuando": "2026-12-25T22:05:31.002Z",
-  "ti_modificado": "2026-12-25T21:30:04.000Z",
-  "ti_via": "directo",
-  "productos": 15941,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-25T21:50:43.716Z",
   "ti_modificado": "2026-12-25T21:30:04.000Z",
   "ti_via": "directo",
   "productos": 15941,
