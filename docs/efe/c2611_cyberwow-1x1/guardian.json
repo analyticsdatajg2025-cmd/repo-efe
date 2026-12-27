@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-27T15:34:39.998Z",
+  "ti_modificado": "2026-12-27T15:29:51.000Z",
+  "ti_via": "nube",
+  "productos": 15958,
+  "cambios": 2,
+  "entraron": 1,
+  "salieron": 0,
+  "con_marco": 15957,
+  "muestra": [
+   "4896 PG NE BORD",
+   "SBS511NFI-M"
+  ]
+ },
+ {
   "cuando": "2026-12-27T15:20:27.032Z",
   "ti_modificado": "2026-12-27T14:30:29.000Z",
   "ti_via": "directo",
@@ -1611,19 +1625,5 @@
   "ti_via": "directo",
   "productos": 15948,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T15:20:27.938Z",
-  "ti_modificado": "2026-12-25T15:18:17.000Z",
-  "ti_via": "directo",
-  "productos": 15948,
-  "cambios": 2,
-  "entraron": 1,
-  "salieron": 0,
-  "con_marco": 15947,
-  "muestra": [
-   "V2000 BORD",
-   "ERS53F2P5CB"
-  ]
  }
 ]
