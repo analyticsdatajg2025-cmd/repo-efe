@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T08:50:33.786Z",
+  "ti_modificado": "2026-12-27T07:59:50.000Z",
+  "ti_via": "directo",
+  "productos": 15952,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T08:35:29.044Z",
   "ti_modificado": "2026-12-27T07:59:50.000Z",
   "ti_via": "directo",
@@ -1472,37 +1479,5 @@
   "ti_via": "directo",
   "productos": 15947,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T08:50:31.460Z",
-  "ti_modificado": "2026-12-25T08:37:15.000Z",
-  "ti_via": "directo",
-  "productos": 15947,
-  "cambios": 37,
-  "entraron": 9,
-  "salieron": 9,
-  "con_marco": 15919,
-  "muestra": [
-   "co360b-m",
-   "v2000 bord",
-   "wt25pbvs6",
-   "chdhx-121-rw",
-   "gs66sdp",
-   "rt38dg6730b1pe",
-   "wd11pvc3s6",
-   "jblwavebeambk",
-   "reinv263nfsd-m",
-   "hyled5529qg",
-   "hyled3259qg",
-   "hyled4326qg",
-   "hyled6513qg",
-   "hyled7007qg",
-   "hyrf1252f",
-   "hyrf302nf",
-   "hyled5030qg",
-   "ers45f2p5eb",
-   "gala10",
-   "cdculinaria9"
-  ]
  }
 ]
