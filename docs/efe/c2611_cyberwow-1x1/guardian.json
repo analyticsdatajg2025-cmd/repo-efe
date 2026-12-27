@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T00:20:30.612Z",
+  "ti_modificado": "2026-12-26T23:28:55.000Z",
+  "ti_via": "directo",
+  "productos": 15957,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T00:05:28.534Z",
   "ti_modificado": "2026-12-26T23:28:55.000Z",
   "ti_via": "directo",
@@ -1640,18 +1647,5 @@
   "ti_via": "nube",
   "productos": 15949,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-24T23:20:30.192Z",
-  "ti_modificado": "2026-12-24T23:16:09.000Z",
-  "ti_via": "directo",
-  "productos": 15949,
-  "cambios": 1,
-  "entraron": 2,
-  "salieron": 2,
-  "con_marco": 15947,
-  "muestra": [
-   "JBLPARTYBOXOTG2"
-  ]
  }
 ]

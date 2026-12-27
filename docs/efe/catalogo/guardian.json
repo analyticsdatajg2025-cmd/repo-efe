@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T00:20:33.605Z",
+  "ti_modificado": "2026-12-26T08:00:21.000Z",
+  "ti_via": "directo",
+  "productos": 15935,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T00:05:30.077Z",
   "ti_modificado": "2026-12-26T08:00:21.000Z",
   "ti_via": "directo",
@@ -1481,12 +1488,5 @@
    "boliq1.5/450-j",
    "ch10plus"
   ]
- },
- {
-  "cuando": "2026-12-24T23:50:31.397Z",
-  "ti_modificado": "2026-12-24T07:46:18.000Z",
-  "ti_via": "directo",
-  "productos": 15933,
-  "cambios": 0
  }
 ]
