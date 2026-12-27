@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T03:20:28.832Z",
+  "ti_modificado": "2026-12-27T02:29:34.000Z",
+  "ti_via": "directo",
+  "productos": 15957,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T03:05:32.912Z",
   "ti_modificado": "2026-12-27T02:29:34.000Z",
   "ti_via": "directo",
@@ -1637,18 +1644,5 @@
   "ti_via": "directo",
   "productos": 15941,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-25T02:35:29.872Z",
-  "ti_modificado": "2026-12-25T02:24:33.000Z",
-  "ti_via": "directo",
-  "productos": 15941,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 3,
-  "con_marco": 15941,
-  "muestra": [
-   "WT22PBTXST"
-  ]
  }
 ]
