@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T16:35:29.242Z",
+  "ti_modificado": "2026-12-27T15:29:51.000Z",
+  "ti_via": "directo",
+  "productos": 15958,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T16:20:27.692Z",
   "ti_modificado": "2026-12-27T15:29:51.000Z",
   "ti_via": "directo",
@@ -1618,12 +1625,5 @@
   "muestra": [
    "VE453"
   ]
- },
- {
-  "cuando": "2026-12-25T16:20:28.653Z",
-  "ti_modificado": "2026-12-25T15:18:17.000Z",
-  "ti_via": "directo",
-  "productos": 15948,
-  "cambios": 0
  }
 ]
