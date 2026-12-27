@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-27T02:05:31.125Z",
+  "ti_modificado": "2026-12-27T00:55:04.000Z",
+  "ti_via": "directo",
+  "productos": 15957,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-27T01:59:19.377Z",
   "ti_modificado": "2026-12-27T00:55:04.000Z",
   "ti_via": "directo",
@@ -1643,12 +1650,5 @@
    "RT38DG6730B1PE",
    "HYRF302NF"
   ]
- },
- {
-  "cuando": "2026-12-25T01:20:31.271Z",
-  "ti_modificado": "2026-12-25T00:34:49.000Z",
-  "ti_via": "directo",
-  "productos": 15945,
-  "cambios": 0
  }
 ]
