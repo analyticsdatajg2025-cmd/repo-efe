@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T00:35:33.903Z",
+  "ti_modificado": "2026-12-28T00:07:03.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T00:20:31.242Z",
   "ti_modificado": "2026-12-28T00:07:03.000Z",
   "ti_via": "directo",
@@ -1487,12 +1494,5 @@
    "cx-fana2070",
    "gb30mpm"
   ]
- },
- {
-  "cuando": "2026-12-25T23:50:36.787Z",
-  "ti_modificado": "2026-12-25T08:37:15.000Z",
-  "ti_via": "directo",
-  "productos": 15947,
-  "cambios": 0
  }
 ]
