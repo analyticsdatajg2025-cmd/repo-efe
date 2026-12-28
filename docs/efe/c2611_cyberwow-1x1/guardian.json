@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T20:05:33.493Z",
+  "ti_modificado": "2026-12-28T19:00:07.000Z",
+  "ti_via": "nube",
+  "productos": 15776,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T19:50:33.126Z",
   "ti_modificado": "2026-12-28T19:00:07.000Z",
   "ti_via": "nube",
@@ -1638,12 +1645,5 @@
    "COMBO IMACO4LA",
    "SMX100022526"
   ]
- },
- {
-  "cuando": "2026-12-26T16:35:33.477Z",
-  "ti_modificado": "2026-12-26T15:28:57.000Z",
-  "ti_via": "directo",
-  "productos": 15933,
-  "cambios": 0
  }
 ]
