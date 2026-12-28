@@ -1,5 +1,27 @@
 [
  {
+  "cuando": "2026-12-28T00:20:31.242Z",
+  "ti_modificado": "2026-12-28T00:07:03.000Z",
+  "ti_via": "directo",
+  "productos": 15950,
+  "cambios": 10,
+  "entraron": 10,
+  "salieron": 12,
+  "con_marco": 15940,
+  "muestra": [
+   "hwm070mk",
+   "4896 pg ne bord",
+   "sbs511nfi-m",
+   "rt38dg6730s9pe",
+   "ch10plus",
+   "cm007",
+   "co99binv-m",
+   "ch50plus",
+   "sm-a576bdbnltp",
+   "un50m60hagxpe"
+  ]
+ },
+ {
   "cuando": "2026-12-28T00:05:29.773Z",
   "ti_modificado": "2026-12-27T07:59:50.000Z",
   "ti_via": "directo",
@@ -1468,13 +1490,6 @@
  },
  {
   "cuando": "2026-12-25T23:50:36.787Z",
-  "ti_modificado": "2026-12-25T08:37:15.000Z",
-  "ti_via": "directo",
-  "productos": 15947,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-25T23:35:31.274Z",
   "ti_modificado": "2026-12-25T08:37:15.000Z",
   "ti_via": "directo",
   "productos": 15947,
