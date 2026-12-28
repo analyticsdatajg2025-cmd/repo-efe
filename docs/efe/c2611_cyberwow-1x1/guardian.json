@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T22:05:33.823Z",
+  "ti_modificado": "2026-12-28T21:39:49.000Z",
+  "ti_via": "directo",
+  "productos": 15792,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T21:50:31.048Z",
   "ti_modificado": "2026-12-28T21:39:49.000Z",
   "ti_via": "directo",
@@ -1659,12 +1666,5 @@
    "CMP6030FX1",
    "MSD480LMRPS0"
   ]
- },
- {
-  "cuando": "2026-12-26T18:05:29.940Z",
-  "ti_modificado": "2026-12-26T16:45:48.000Z",
-  "ti_via": "directo",
-  "productos": 15932,
-  "cambios": 0
  }
 ]
