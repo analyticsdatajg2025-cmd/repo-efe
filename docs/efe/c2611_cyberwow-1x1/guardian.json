@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T19:20:30.209Z",
+  "ti_modificado": "2026-12-28T19:00:07.000Z",
+  "ti_via": "directo",
+  "productos": 15776,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T19:05:29.651Z",
   "ti_modificado": "2026-12-28T19:00:07.000Z",
   "ti_via": "directo",
@@ -1638,21 +1645,5 @@
   "ti_via": "directo",
   "productos": 15933,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T15:35:31.655Z",
-  "ti_modificado": "2026-12-26T15:28:57.000Z",
-  "ti_via": "directo",
-  "productos": 15933,
-  "cambios": 4,
-  "entraron": 1,
-  "salieron": 2,
-  "con_marco": 15932,
-  "muestra": [
-   "GS51MPD",
-   "WD11PVC3S6",
-   "RI-389DI",
-   "EFH42S2P5AW"
-  ]
  }
 ]
