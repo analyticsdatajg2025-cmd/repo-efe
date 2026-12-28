@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-28T14:35:31.413Z",
+  "ti_modificado": "2026-12-28T14:34:51.000Z",
+  "ti_via": "directo",
+  "productos": 16165,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 16165,
+  "muestra": [
+   "CO360B-M"
+  ]
+ },
+ {
   "cuando": "2026-12-28T14:20:32.576Z",
   "ti_modificado": "2026-12-28T13:21:12.000Z",
   "ti_via": "directo",
@@ -1630,12 +1643,5 @@
   "muestra": [
    "UN75U8000HGXPE"
   ]
- },
- {
-  "cuando": "2026-12-26T13:20:30.954Z",
-  "ti_modificado": "2026-12-26T05:50:30.000Z",
-  "ti_via": "directo",
-  "productos": 15935,
-  "cambios": 0
  }
 ]
