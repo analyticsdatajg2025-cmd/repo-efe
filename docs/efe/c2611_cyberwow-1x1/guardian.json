@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T06:50:32.966Z",
+  "ti_modificado": "2026-12-28T05:28:53.000Z",
+  "ti_via": "directo",
+  "productos": 16167,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T06:35:32.208Z",
   "ti_modificado": "2026-12-28T05:28:53.000Z",
   "ti_via": "directo",
@@ -1651,12 +1658,5 @@
    "13VULCANO",
    "GRANADA"
   ]
- },
- {
-  "cuando": "2026-12-26T05:50:31.835Z",
-  "ti_modificado": "2026-12-26T04:25:49.000Z",
-  "ti_via": "directo",
-  "productos": 15935,
-  "cambios": 0
  }
 ]
