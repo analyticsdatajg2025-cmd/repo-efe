@@ -1,6 +1,8 @@
 {
- "pedido": "2026-12-28T15:19:47.285Z",
+ "pedido": "2026-12-28T18:00:47.497Z",
  "slugs": [
-  "efe/c2611_cyberwow-1x1"
- ]
+  "efe/c2611_cyberwow-1x1",
+  "efe/catalogo"
+ ],
+ "auto": true
 }
