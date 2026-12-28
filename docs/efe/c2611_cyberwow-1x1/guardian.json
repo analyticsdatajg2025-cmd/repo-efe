@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-28T01:35:28.774Z",
+  "ti_modificado": "2026-12-28T01:03:15.000Z",
+  "ti_via": "directo",
+  "productos": 15949,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-28T01:20:29.006Z",
   "ti_modificado": "2026-12-28T01:03:15.000Z",
   "ti_via": "directo",
@@ -1633,12 +1640,5 @@
    "ERS45F2P5EB",
    "GB30MPM"
   ]
- },
- {
-  "cuando": "2026-12-26T00:35:34.206Z",
-  "ti_modificado": "2026-12-25T23:16:00.000Z",
-  "ti_via": "directo",
-  "productos": 15939,
-  "cambios": 0
  }
 ]
