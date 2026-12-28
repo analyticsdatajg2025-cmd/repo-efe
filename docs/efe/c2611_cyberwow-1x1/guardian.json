@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-28T01:05:29.836Z",
+  "ti_modificado": "2026-12-28T01:03:15.000Z",
+  "ti_via": "directo",
+  "productos": 15949,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15949,
+  "muestra": [
+   "GS66SDP"
+  ]
+ },
+ {
   "cuando": "2026-12-28T00:50:33.669Z",
   "ti_modificado": "2026-12-27T23:44:37.000Z",
   "ti_via": "directo",
@@ -1623,13 +1636,6 @@
  },
  {
   "cuando": "2026-12-26T00:20:28.526Z",
-  "ti_modificado": "2026-12-25T23:16:00.000Z",
-  "ti_via": "directo",
-  "productos": 15939,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-26T00:05:30.994Z",
   "ti_modificado": "2026-12-25T23:16:00.000Z",
   "ti_via": "directo",
   "productos": 15939,
