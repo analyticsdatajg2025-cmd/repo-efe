@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T05:50:42.513Z",
+  "ti_modificado": "2026-12-29T05:25:13.000Z",
+  "ti_via": "directo",
+  "productos": 15776,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T05:35:31.459Z",
   "ti_modificado": "2026-12-29T05:25:13.000Z",
   "ti_via": "directo",
@@ -1693,21 +1700,5 @@
   "ti_via": "directo",
   "productos": 15957,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T01:05:30.594Z",
-  "ti_modificado": "2026-12-27T00:55:04.000Z",
-  "ti_via": "directo",
-  "productos": 15957,
-  "cambios": 4,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 15957,
-  "muestra": [
-   "4896 PG NE BORD",
-   "ERS432HBWD",
-   "UN98U9500HGXPE",
-   "58NU850BPSD"
-  ]
  }
 ]
