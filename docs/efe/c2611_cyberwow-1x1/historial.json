@@ -1,5 +1,26 @@
 [
  {
+  "cuando": "2026-12-29T23:40:41.626Z",
+  "productos": 15772,
+  "nuevas": 0,
+  "reusadas": 15772,
+  "retiradas": 17629,
+  "borradas": 0,
+  "paso": "Unir",
+  "leidos": 15853,
+  "fuera": {
+   "sin foto": 81,
+   "sin precio": 0,
+   "sin link": 0,
+   "repetidos": 0,
+   "pendientes": 0
+  },
+  "atrasadas": 0,
+  "originales": 0,
+  "ti_modificado": "2026-12-29T23:30:42.000Z",
+  "ti_via": "directo"
+ },
+ {
   "cuando": "2026-12-29T23:05:40.143Z",
   "productos": 15775,
   "nuevas": 0,
@@ -1236,27 +1257,6 @@
   "atrasadas": 0,
   "originales": 0,
   "ti_modificado": "2026-12-26T23:28:55.000Z",
-  "ti_via": "directo"
- },
- {
-  "cuando": "2026-12-26T23:02:49.261Z",
-  "productos": 15924,
-  "nuevas": 0,
-  "reusadas": 15924,
-  "retiradas": 93,
-  "borradas": 0,
-  "paso": "Unir",
-  "leidos": 16007,
-  "fuera": {
-   "sin foto": 83,
-   "sin precio": 0,
-   "sin link": 0,
-   "repetidos": 0,
-   "pendientes": 0
-  },
-  "atrasadas": 0,
-  "originales": 0,
-  "ti_modificado": "2026-12-26T22:30:23.000Z",
   "ti_via": "directo"
  }
 ]
