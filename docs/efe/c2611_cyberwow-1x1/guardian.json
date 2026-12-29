@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T09:20:33.468Z",
+  "ti_modificado": "2026-12-29T05:25:13.000Z",
+  "ti_via": "directo",
+  "productos": 15776,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T09:05:36.837Z",
   "ti_modificado": "2026-12-29T05:25:13.000Z",
   "ti_via": "directo",
@@ -1675,19 +1682,5 @@
   "ti_via": "directo",
   "productos": 15953,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T04:20:59.072Z",
-  "ti_modificado": "2026-12-27T04:15:46.000Z",
-  "ti_via": "nube",
-  "productos": 15953,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 1,
-  "con_marco": 15953,
-  "muestra": [
-   "MOTOG17BLUE2",
-   "5109CCTT"
-  ]
  }
 ]
