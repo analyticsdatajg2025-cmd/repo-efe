@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T20:35:27.848Z",
+  "ti_modificado": "2026-12-29T19:29:35.000Z",
+  "ti_via": "directo",
+  "productos": 15786,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T20:20:34.347Z",
   "ti_modificado": "2026-12-29T19:29:35.000Z",
   "ti_via": "directo",
@@ -1777,12 +1784,5 @@
    "4896 PG NE BORD",
    "SBS511NFI-M"
   ]
- },
- {
-  "cuando": "2026-12-27T15:20:27.032Z",
-  "ti_modificado": "2026-12-27T14:30:29.000Z",
-  "ti_via": "directo",
-  "productos": 15957,
-  "cambios": 0
  }
 ]
