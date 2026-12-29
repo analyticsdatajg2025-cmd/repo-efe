@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-29T15:05:32.253Z",
+  "ti_modificado": "2026-12-29T14:56:25.000Z",
+  "ti_via": "directo",
+  "productos": 15784,
+  "cambios": 20,
+  "entraron": 14,
+  "salieron": 6,
+  "con_marco": 15770,
+  "muestra": [
+   "15830 NE BORD",
+   "4896 PG NE BORD",
+   "CO250B-M",
+   "S1663 NE BORD",
+   "ERS432HBWD",
+   "CH10PLUS",
+   "JBLWAVEBEAMBK",
+   "RI-795DNI",
+   "MI120SINV-M",
+   "VT38SPYC",
+   "5109CAEG",
+   "SM-A576BDBNLTP",
+   "JBLPB130BLKAM",
+   "CH45PLUS",
+   "CFI-2115A",
+   "JBLPB130WHT",
+   "58NU850BPSD",
+   "CHMHM316PHVLB0",
+   "ERT18G2HNB",
+   "CI-320IGR"
+  ]
+ },
+ {
   "cuando": "2026-12-29T14:50:34.568Z",
   "ti_modificado": "2026-12-29T05:25:13.000Z",
   "ti_via": "directo",
@@ -1667,13 +1699,6 @@
  },
  {
   "cuando": "2026-12-27T10:20:29.795Z",
-  "ti_modificado": "2026-12-27T05:26:13.000Z",
-  "ti_via": "directo",
-  "productos": 15952,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-27T10:05:29.080Z",
   "ti_modificado": "2026-12-27T05:26:13.000Z",
   "ti_via": "directo",
   "productos": 15952,
