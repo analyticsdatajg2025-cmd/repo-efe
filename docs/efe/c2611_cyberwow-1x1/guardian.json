@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T21:50:33.768Z",
+  "ti_modificado": "2026-12-29T21:22:55.000Z",
+  "ti_via": "directo",
+  "productos": 15786,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T21:35:33.550Z",
   "ti_modificado": "2026-12-29T21:22:55.000Z",
   "ti_via": "directo",
@@ -1811,20 +1818,5 @@
   "ti_via": "directo",
   "productos": 15957,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T16:50:58.359Z",
-  "ti_modificado": "2026-12-27T16:40:25.000Z",
-  "ti_via": "nube",
-  "productos": 15957,
-  "cambios": 3,
-  "entraron": 0,
-  "salieron": 1,
-  "con_marco": 15957,
-  "muestra": [
-   "15718R NE BORD",
-   "CH10PLUS",
-   "58NU850BPSD"
-  ]
  }
 ]
