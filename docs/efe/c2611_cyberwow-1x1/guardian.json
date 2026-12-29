@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-29T05:35:31.459Z",
+  "ti_modificado": "2026-12-29T05:25:13.000Z",
+  "ti_via": "directo",
+  "productos": 15776,
+  "cambios": 29,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15749,
+  "muestra": [
+   "TH-805VI",
+   "TH-37PF",
+   "PL-TH7170N",
+   "ET-TH2540I",
+   "EXT-TH2670I",
+   "EOL-TH36PF",
+   "GT31WPP",
+   "TH-48N",
+   "TH-300PB",
+   "TH-75N01",
+   "WT19BVTB",
+   "CH10PLUS",
+   "TH-35PF",
+   "TH-790D",
+   "REINV263NFSD-M",
+   "TH-7060",
+   "TH-7100",
+   "VT26WPM",
+   "WT22EGTX",
+   "GALA10"
+  ]
+ },
+ {
   "cuando": "2026-12-29T05:20:30.551Z",
   "ti_modificado": "2026-12-29T04:25:26.000Z",
   "ti_via": "directo",
@@ -1677,12 +1709,5 @@
    "UN98U9500HGXPE",
    "58NU850BPSD"
   ]
- },
- {
-  "cuando": "2026-12-27T00:50:28.981Z",
-  "ti_modificado": "2026-12-26T23:28:55.000Z",
-  "ti_via": "directo",
-  "productos": 15957,
-  "cambios": 0
  }
 ]
