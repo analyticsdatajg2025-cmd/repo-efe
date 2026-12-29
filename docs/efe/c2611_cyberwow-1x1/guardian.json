@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T22:52:07.230Z",
+  "ti_modificado": "2026-12-29T22:30:04.000Z",
+  "ti_via": "nube",
+  "productos": 15775,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T22:36:08.607Z",
   "ti_modificado": "2026-12-29T22:30:04.000Z",
   "ti_via": "nube",
@@ -1823,21 +1830,5 @@
   "ti_via": "directo",
   "productos": 15957,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T17:50:43.720Z",
-  "ti_modificado": "2026-12-27T17:40:29.000Z",
-  "ti_via": "directo",
-  "productos": 15957,
-  "cambios": 4,
-  "entraron": 1,
-  "salieron": 1,
-  "con_marco": 15956,
-  "muestra": [
-   "15718R NE BORD",
-   "CM007",
-   "ERB44",
-   "CH50PLUS"
-  ]
  }
 ]
