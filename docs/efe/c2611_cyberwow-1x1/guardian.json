@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T01:36:08.784Z",
+  "ti_modificado": "2026-12-29T01:03:01.000Z",
+  "ti_via": "nube",
+  "productos": 15783,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T01:20:35.034Z",
   "ti_modificado": "2026-12-29T01:03:01.000Z",
   "ti_via": "directo",
@@ -1689,12 +1696,5 @@
    "ATP1701112963444",
    "ZAEJ0105PE"
   ]
- },
- {
-  "cuando": "2026-12-26T20:50:32.971Z",
-  "ti_modificado": "2026-12-26T19:32:34.000Z",
-  "ti_via": "directo",
-  "productos": 15926,
-  "cambios": 0
  }
 ]
