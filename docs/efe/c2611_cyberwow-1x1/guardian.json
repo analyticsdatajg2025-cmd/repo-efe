@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T07:36:04.469Z",
+  "ti_modificado": "2026-12-29T05:25:13.000Z",
+  "ti_via": "nube",
+  "productos": 15776,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T07:20:30.456Z",
   "ti_modificado": "2026-12-29T05:25:13.000Z",
   "ti_via": "directo",
@@ -1686,19 +1693,5 @@
   "ti_via": "directo",
   "productos": 15957,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T02:35:30.068Z",
-  "ti_modificado": "2026-12-27T02:29:34.000Z",
-  "ti_via": "directo",
-  "productos": 15957,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 15957,
-  "muestra": [
-   "CO142BINV-M",
-   "B0FLJK7L52"
-  ]
  }
 ]
