@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T12:20:31.541Z",
+  "ti_modificado": "2026-12-29T07:58:01.000Z",
+  "ti_via": "directo",
+  "productos": 15787,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T12:05:32.140Z",
   "ti_modificado": "2026-12-29T07:58:01.000Z",
   "ti_via": "directo",
@@ -1481,28 +1488,5 @@
   "ti_via": "directo",
   "productos": 15952,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T08:05:33.687Z",
-  "ti_modificado": "2026-12-27T07:59:50.000Z",
-  "ti_via": "directo",
-  "productos": 15952,
-  "cambios": 11,
-  "entraron": 0,
-  "salieron": 5,
-  "con_marco": 15952,
-  "muestra": [
-   "4896 pg ne bord",
-   "ppr1605",
-   "hyled5025qg",
-   "mg6k4be/a",
-   "ch50plus",
-   "co142binv-m",
-   "jblgripblkam",
-   "motog17blue2",
-   "5109cctt",
-   "un55u8000hgxpe",
-   "un50m60hagxpe"
-  ]
  }
 ]
