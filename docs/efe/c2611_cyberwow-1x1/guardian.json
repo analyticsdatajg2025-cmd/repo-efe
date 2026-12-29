@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T23:20:31.012Z",
+  "ti_modificado": "2026-12-29T22:30:04.000Z",
+  "ti_via": "directo",
+  "productos": 15775,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T22:52:07.230Z",
   "ti_modificado": "2026-12-29T22:30:04.000Z",
   "ti_via": "nube",
@@ -1823,12 +1830,5 @@
    "RT38DG6730S9PE",
    "PS19624152"
   ]
- },
- {
-  "cuando": "2026-12-27T18:20:33.062Z",
-  "ti_modificado": "2026-12-27T17:40:29.000Z",
-  "ti_via": "directo",
-  "productos": 15957,
-  "cambios": 0
  }
 ]
