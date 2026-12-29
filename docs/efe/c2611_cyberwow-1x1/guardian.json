@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-29T21:35:33.550Z",
+  "ti_modificado": "2026-12-29T21:22:55.000Z",
+  "ti_via": "directo",
+  "productos": 15786,
+  "cambios": 37,
+  "entraron": 11,
+  "salieron": 11,
+  "con_marco": 15775,
+  "muestra": [
+   "FPSTJE316W-051",
+   "LG-220LED",
+   "4896 PG NE BORD",
+   "COMBO BLANCO 4",
+   "AUD2025104",
+   "GT33WPP",
+   "250+4119",
+   "OS-PSCFX7001W",
+   "3120TURE15COV2",
+   "PARL2024217",
+   "PE9240310A",
+   "BOLIQ1.5/450-J",
+   "BOLIQ1.5/800-J",
+   "RI-469DI",
+   "SM-A566EZKFLTP",
+   "UN55U8000FGXPE",
+   "32S55",
+   "JBLCHARGE6REDAM",
+   "CKSTRC10DFBLK",
+   "CKSTRC10DFSKE"
+  ]
+ },
+ {
   "cuando": "2026-12-29T21:20:33.583Z",
   "ti_modificado": "2026-12-29T20:41:17.000Z",
   "ti_via": "directo",
@@ -1794,12 +1826,5 @@
    "CH10PLUS",
    "58NU850BPSD"
   ]
- },
- {
-  "cuando": "2026-12-27T16:35:29.242Z",
-  "ti_modificado": "2026-12-27T15:29:51.000Z",
-  "ti_via": "directo",
-  "productos": 15958,
-  "cambios": 0
  }
 ]
