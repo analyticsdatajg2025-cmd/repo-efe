@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T00:20:38.353Z",
+  "ti_modificado": "2026-12-28T23:33:05.000Z",
+  "ti_via": "directo",
+  "productos": 15792,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T00:05:28.221Z",
   "ti_modificado": "2026-12-28T23:33:05.000Z",
   "ti_via": "directo",
@@ -1681,22 +1688,5 @@
   "ti_via": "directo",
   "productos": 15926,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T19:35:44.695Z",
-  "ti_modificado": "2026-12-26T19:32:34.000Z",
-  "ti_via": "directo",
-  "productos": 15926,
-  "cambios": 5,
-  "entraron": 2,
-  "salieron": 7,
-  "con_marco": 15924,
-  "muestra": [
-   "CO250B-M",
-   "S1663 NE BORD",
-   "28299/011",
-   "VT38SPYC",
-   "N17PRO5GBLK+BUN"
-  ]
  }
 ]
