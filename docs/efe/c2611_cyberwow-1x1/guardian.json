@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-29T01:50:32.443Z",
+  "ti_modificado": "2026-12-29T01:03:01.000Z",
+  "ti_via": "directo",
+  "productos": 15783,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-29T01:36:08.784Z",
   "ti_modificado": "2026-12-29T01:03:01.000Z",
   "ti_via": "nube",
@@ -1682,19 +1689,5 @@
   "ti_via": "directo",
   "productos": 15923,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-26T21:05:49.030Z",
-  "ti_modificado": "2026-12-26T20:53:49.000Z",
-  "ti_via": "directo",
-  "productos": 15923,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 3,
-  "con_marco": 15923,
-  "muestra": [
-   "ATP1701112963444",
-   "ZAEJ0105PE"
-  ]
  }
 ]
