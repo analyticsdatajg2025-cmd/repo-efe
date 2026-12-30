@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T22:20:28.401Z",
+  "ti_modificado": "2026-12-30T21:55:50.000Z",
+  "ti_via": "directo",
+  "productos": 15130,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T22:05:28.794Z",
   "ti_modificado": "2026-12-30T21:55:50.000Z",
   "ti_via": "directo",
@@ -1935,12 +1942,5 @@
    "CH45PLUS",
    "FX607VJR-TU297W"
   ]
- },
- {
-  "cuando": "2026-12-28T18:50:30.225Z",
-  "ti_modificado": "2026-12-28T17:50:34.000Z",
-  "ti_via": "directo",
-  "productos": 15774,
-  "cambios": 0
  }
 ]
