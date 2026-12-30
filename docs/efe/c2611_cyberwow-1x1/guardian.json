@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-30T01:35:32.121Z",
+  "ti_modificado": "2026-12-30T01:25:07.000Z",
+  "ti_via": "directo",
+  "productos": 15762,
+  "cambios": 25,
+  "entraron": 6,
+  "salieron": 16,
+  "con_marco": 15756,
+  "muestra": [
+   "BB-MAYA",
+   "SOLEGASN10TFV2",
+   "FPSTJE316W-051",
+   "CWC 2880",
+   "POOL BLASTE MAX",
+   "BOXSM-105-CJ4",
+   "DOR-ROCBLK-1351",
+   "DORERP-KSI-BLK1",
+   "PAZ600021",
+   "SLS990201",
+   "RT38DG6730S9PE",
+   "HO20202404",
+   "UN55U8000FGXPE",
+   "BO0008012033001",
+   "CO99BINV-M",
+   "BOXET-QSI3",
+   "CKSTRCB10DFSKE",
+   "C11CL41301",
+   "CO142BINV-M",
+   "VT38SPYC"
+  ]
+ },
+ {
   "cuando": "2026-12-30T01:20:30.212Z",
   "ti_modificado": "2026-12-29T23:30:42.000Z",
   "ti_via": "directo",
@@ -1830,12 +1862,5 @@
   "muestra": [
    "UN50M60HAGXPE"
   ]
- },
- {
-  "cuando": "2026-12-27T20:20:29.724Z",
-  "ti_modificado": "2026-12-27T19:29:29.000Z",
-  "ti_via": "directo",
-  "productos": 15957,
-  "cambios": 0
  }
 ]
