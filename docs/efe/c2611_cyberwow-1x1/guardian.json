@@ -1,5 +1,30 @@
 [
  {
+  "cuando": "2026-12-30T05:35:32.172Z",
+  "ti_modificado": "2026-12-30T05:21:13.000Z",
+  "ti_via": "directo",
+  "productos": 15765,
+  "cambios": 13,
+  "entraron": 4,
+  "salieron": 0,
+  "con_marco": 15748,
+  "muestra": [
+   "CH10PLUS",
+   "CH40PLUS",
+   "RX 430 PLUS",
+   "REINV263NFSD-M",
+   "CO99BINV-M",
+   "SBS436NFI-H",
+   "RX511PLUS",
+   "CH50PLUS",
+   "CO142BINV-M",
+   "MI120SINV-M",
+   "CO360BG-M",
+   "RE180LFS-H",
+   "CH45PLUS"
+  ]
+ },
+ {
   "cuando": "2026-12-30T05:20:28.139Z",
   "ti_modificado": "2026-12-30T04:26:13.000Z",
   "ti_via": "directo",
@@ -1854,13 +1879,6 @@
  },
  {
   "cuando": "2026-12-28T00:35:31.467Z",
-  "ti_modificado": "2026-12-27T23:44:37.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T00:20:29.032Z",
   "ti_modificado": "2026-12-27T23:44:37.000Z",
   "ti_via": "directo",
   "productos": 15950,
