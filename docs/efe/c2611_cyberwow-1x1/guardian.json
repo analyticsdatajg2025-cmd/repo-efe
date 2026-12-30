@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T04:05:54.436Z",
+  "ti_modificado": "2026-12-30T03:25:01.000Z",
+  "ti_via": "directo",
+  "productos": 15760,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T03:50:30.061Z",
   "ti_modificado": "2026-12-30T03:25:01.000Z",
   "ti_via": "directo",
@@ -1850,19 +1857,5 @@
   "ti_via": "directo",
   "productos": 15950,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T22:50:32.335Z",
-  "ti_modificado": "2026-12-27T22:49:15.000Z",
-  "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 2,
-  "entraron": 3,
-  "salieron": 5,
-  "con_marco": 15947,
-  "muestra": [
-   "EWIW13F2USVG",
-   "SM-A576BDBNLTP"
-  ]
  }
 ]
