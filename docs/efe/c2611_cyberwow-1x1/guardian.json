@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-30T20:35:31.596Z",
+  "ti_modificado": "2026-12-30T19:31:58.000Z",
+  "ti_via": "directo",
+  "productos": 15141,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-30T20:20:32.419Z",
   "ti_modificado": "2026-12-30T19:31:58.000Z",
   "ti_via": "directo",
@@ -1898,18 +1905,5 @@
   "ti_via": "directo",
   "productos": 16165,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T14:35:31.413Z",
-  "ti_modificado": "2026-12-28T14:34:51.000Z",
-  "ti_via": "directo",
-  "productos": 16165,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 16165,
-  "muestra": [
-   "CO360B-M"
-  ]
  }
 ]
