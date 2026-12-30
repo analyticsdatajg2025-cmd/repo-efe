@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-30T22:05:28.794Z",
+  "ti_modificado": "2026-12-30T21:55:50.000Z",
+  "ti_via": "directo",
+  "productos": 15130,
+  "cambios": 22,
+  "entraron": 0,
+  "salieron": 3,
+  "con_marco": 15130,
+  "muestra": [
+   "BL4125VN",
+   "FPSTJE316W-051",
+   "HWM070MK",
+   "BLSTKAGWRD053",
+   "BVSTKT4177W-053",
+   "DM-BLSTPEGGPB",
+   "WA17CG6441BVPE",
+   "ERS432HBWD",
+   "CKSTAF60WMDF",
+   "DM-BVSTEM7400",
+   "DM-BLSTAC-GXS",
+   "COMBO IMACO10",
+   "HWM100",
+   "CKSTRC10DFBLK",
+   "CKSTRCB10DFBLK",
+   "CX-HV1.7IX",
+   "PE9160240A",
+   "GTX-OSPRHC24LSS",
+   "HYLED6005QG",
+   "PE9359790A"
+  ]
+ },
+ {
   "cuando": "2026-12-30T21:50:31.130Z",
   "ti_modificado": "2026-12-30T20:58:43.000Z",
   "ti_via": "directo",
@@ -1906,13 +1938,6 @@
  },
  {
   "cuando": "2026-12-28T18:50:30.225Z",
-  "ti_modificado": "2026-12-28T17:50:34.000Z",
-  "ti_via": "directo",
-  "productos": 15774,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T18:35:31.090Z",
   "ti_modificado": "2026-12-28T17:50:34.000Z",
   "ti_via": "directo",
   "productos": 15774,
