@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-30T22:50:44.663Z",
+  "ti_modificado": "2026-12-30T22:38:02.000Z",
+  "ti_via": "directo",
+  "productos": 15047,
+  "cambios": 57,
+  "entraron": 1,
+  "salieron": 84,
+  "con_marco": 15043,
+  "muestra": [
+   "FSM370P",
+   "IVA13",
+   "CEI-90NEVC",
+   "CEI-602NE",
+   "CEI-902CRP",
+   "EGASI-604CGNE",
+   "EGASI-905CGNE",
+   "EGI-905VDNEG",
+   "HI-NX",
+   "OAI-BL15",
+   "HEI-75NGP",
+   "INV-00371",
+   "GTX1000915",
+   "OAI-BL18",
+   "15752 PGNE BORD",
+   "EGI-604VDNEG",
+   "EI-CR",
+   "MWI-20TCRP",
+   "MWI-32TCRP",
+   "MWI-32TNEP"
+  ]
+ },
+ {
   "cuando": "2026-12-30T22:35:29.891Z",
   "ti_modificado": "2026-12-30T21:55:50.000Z",
   "ti_via": "directo",
@@ -1908,13 +1940,6 @@
   "cuando": "2026-12-28T19:50:33.126Z",
   "ti_modificado": "2026-12-28T19:00:07.000Z",
   "ti_via": "nube",
-  "productos": 15776,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-28T19:35:40.316Z",
-  "ti_modificado": "2026-12-28T19:00:07.000Z",
-  "ti_via": "directo",
   "productos": 15776,
   "cambios": 0
  }
