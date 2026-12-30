@@ -1,5 +1,20 @@
 [
  {
+  "cuando": "2026-12-30T04:35:34.468Z",
+  "ti_modificado": "2026-12-30T04:26:13.000Z",
+  "ti_via": "nube",
+  "productos": 15761,
+  "cambios": 3,
+  "entraron": 2,
+  "salieron": 1,
+  "con_marco": 15759,
+  "muestra": [
+   "15830 NE BORD",
+   "32S55",
+   "BEE-S-KB5AA"
+  ]
+ },
+ {
   "cuando": "2026-12-30T04:20:28.814Z",
   "ti_modificado": "2026-12-30T03:25:01.000Z",
   "ti_via": "directo",
@@ -1848,13 +1863,6 @@
   "cuando": "2026-12-27T23:36:00.620Z",
   "ti_modificado": "2026-12-27T22:49:15.000Z",
   "ti_via": "directo",
-  "productos": 15950,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-27T23:22:52.590Z",
-  "ti_modificado": "2026-12-27T22:49:15.000Z",
-  "ti_via": "nube",
   "productos": 15950,
   "cambios": 0
  }
