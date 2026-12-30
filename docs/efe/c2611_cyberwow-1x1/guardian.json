@@ -1,5 +1,21 @@
 [
  {
+  "cuando": "2026-12-30T19:35:31.471Z",
+  "ti_modificado": "2026-12-30T19:31:58.000Z",
+  "ti_via": "directo",
+  "productos": 15141,
+  "cambios": 4,
+  "entraron": 3,
+  "salieron": 6,
+  "con_marco": 15138,
+  "muestra": [
+   "55QNED70BSA",
+   "JBLPB130WHT",
+   "P29525457",
+   "POWER7000"
+  ]
+ },
+ {
   "cuando": "2026-12-30T19:20:31.770Z",
   "ti_modificado": "2026-12-30T18:46:29.000Z",
   "ti_via": "directo",
@@ -1895,16 +1911,5 @@
   "ti_via": "directo",
   "productos": 16165,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T13:35:31.842Z",
-  "ti_modificado": "2026-12-28T13:21:12.000Z",
-  "ti_via": "directo",
-  "productos": 16165,
-  "cambios": 0,
-  "entraron": 1,
-  "salieron": 3,
-  "con_marco": 16164,
-  "muestra": []
  }
 ]
