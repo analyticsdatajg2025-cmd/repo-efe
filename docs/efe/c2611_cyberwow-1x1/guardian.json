@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-30T23:50:29.379Z",
+  "ti_modificado": "2026-12-30T23:41:06.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 41,
+  "con_marco": 15006,
+  "muestra": [
+   "BVSTEM7300-053"
+  ]
+ },
+ {
   "cuando": "2026-12-30T23:35:29.714Z",
   "ti_modificado": "2026-12-30T22:38:02.000Z",
   "ti_via": "directo",
@@ -1916,31 +1929,5 @@
   "ti_via": "directo",
   "productos": 15799,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T20:35:30.648Z",
-  "ti_modificado": "2026-12-28T20:33:16.000Z",
-  "ti_via": "directo",
-  "productos": 15799,
-  "cambios": 14,
-  "entraron": 31,
-  "salieron": 8,
-  "con_marco": 15768,
-  "muestra": [
-   "EWIW13F2USVG",
-   "4896 PG NE BORD",
-   "CO250B-M",
-   "FT-89710",
-   "ERD090G2HWB",
-   "EFEGC00905",
-   "D-ALMOHADILLA-G",
-   "D-ALMOHADILLA-N",
-   "G-ALMOHADILLA-G",
-   "G-ALMOHADILLA-N",
-   "EFH20S2P5AW",
-   "WT22PBTXST",
-   "WT18PBTX",
-   "ERB25A2P5AB"
-  ]
  }
 ]
