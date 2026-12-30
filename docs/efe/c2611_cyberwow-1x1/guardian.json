@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-30T02:50:30.264Z",
+  "ti_modificado": "2026-12-30T02:42:32.000Z",
+  "ti_via": "directo",
+  "productos": 15762,
+  "cambios": 2,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15762,
+  "muestra": [
+   "HYG1500",
+   "UN55U8000FGXPE"
+  ]
+ },
+ {
   "cuando": "2026-12-30T02:35:29.397Z",
   "ti_modificado": "2026-12-30T01:25:07.000Z",
   "ti_via": "directo",
@@ -1841,20 +1855,5 @@
   "ti_via": "directo",
   "productos": 15952,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-27T21:35:31.994Z",
-  "ti_modificado": "2026-12-27T21:26:52.000Z",
-  "ti_via": "directo",
-  "productos": 15952,
-  "cambios": 3,
-  "entraron": 1,
-  "salieron": 5,
-  "con_marco": 15951,
-  "muestra": [
-   "CO99BINV-M",
-   "PS30328662",
-   "PS263871781"
-  ]
  }
 ]
