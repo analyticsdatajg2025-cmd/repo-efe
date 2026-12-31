@@ -1,5 +1,23 @@
 [
  {
+  "cuando": "2026-12-31T15:20:46.549Z",
+  "ti_modificado": "2026-12-31T15:16:00.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 6,
+  "entraron": 2,
+  "salieron": 2,
+  "con_marco": 15004,
+  "muestra": [
+   "BO120DM",
+   "CO250B-M",
+   "CO360B-M",
+   "CDCULINARIA9",
+   "MT09CDBWCC32EC1",
+   "70NU850BPSD"
+  ]
+ },
+ {
   "cuando": "2026-12-31T15:05:27.635Z",
   "ti_modificado": "2026-12-31T14:27:46.000Z",
   "ti_via": "directo",
@@ -1888,13 +1906,6 @@
  },
  {
   "cuando": "2026-12-29T13:05:37.456Z",
-  "ti_modificado": "2026-12-29T05:25:13.000Z",
-  "ti_via": "directo",
-  "productos": 15776,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T12:57:30.587Z",
   "ti_modificado": "2026-12-29T05:25:13.000Z",
   "ti_via": "directo",
   "productos": 15776,
