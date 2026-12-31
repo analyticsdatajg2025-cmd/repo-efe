@@ -1,5 +1,21 @@
 [
  {
+  "cuando": "2026-12-31T18:50:26.821Z",
+  "ti_modificado": "2026-12-31T18:42:15.000Z",
+  "ti_via": "directo",
+  "productos": 15001,
+  "cambios": 4,
+  "entraron": 3,
+  "salieron": 6,
+  "con_marco": 14998,
+  "muestra": [
+   "BLST3AR2G053",
+   "GS66SXT",
+   "S1663 NE BORD",
+   "50S55A"
+  ]
+ },
+ {
   "cuando": "2026-12-31T18:35:32.910Z",
   "ti_modificado": "2026-12-31T17:56:45.000Z",
   "ti_via": "directo",
@@ -1864,13 +1880,6 @@
  },
  {
   "cuando": "2026-12-29T16:35:33.180Z",
-  "ti_modificado": "2026-12-29T15:57:59.000Z",
-  "ti_via": "directo",
-  "productos": 15787,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T16:20:29.438Z",
   "ti_modificado": "2026-12-29T15:57:59.000Z",
   "ti_via": "directo",
   "productos": 15787,
