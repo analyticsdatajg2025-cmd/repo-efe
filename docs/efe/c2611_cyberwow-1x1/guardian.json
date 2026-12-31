@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T19:20:27.613Z",
+  "ti_modificado": "2026-12-31T18:42:15.000Z",
+  "ti_via": "directo",
+  "productos": 15001,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T19:05:30.465Z",
   "ti_modificado": "2026-12-31T18:42:15.000Z",
   "ti_via": "directo",
@@ -1852,37 +1859,5 @@
   "ti_via": "directo",
   "productos": 15785,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T16:50:30.870Z",
-  "ti_modificado": "2026-12-29T16:46:59.000Z",
-  "ti_via": "directo",
-  "productos": 15785,
-  "cambios": 24,
-  "entraron": 10,
-  "salieron": 12,
-  "con_marco": 15760,
-  "muestra": [
-   "TWVS400894",
-   "RT31DG5220S9PE",
-   "RT42DG6770B1PE",
-   "WA19CG6441BDPE",
-   "S1663 NE BORD",
-   "ERS432HBWD",
-   "WA80F19S8BPE",
-   "WA80F21B9BPE",
-   "JBLCHARGE6REDAM",
-   "CS-IP16-MAG-TRA",
-   "EFEGC04022",
-   "WW10DG5U34ABPE",
-   "WD12FG6B94BBPE",
-   "RI-795DNI",
-   "CH50PLUS",
-   "WA40F13E4CPE",
-   "WA40F15E4CPE",
-   "WA40F19E7CPE",
-   "BG6934177786150",
-   "A7PROBLACK"
-  ]
  }
 ]
