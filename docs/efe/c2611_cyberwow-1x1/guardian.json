@@ -1,5 +1,27 @@
 [
  {
+  "cuando": "2026-12-31T16:50:44.725Z",
+  "ti_modificado": "2026-12-31T16:44:35.000Z",
+  "ti_via": "directo",
+  "productos": 15010,
+  "cambios": 10,
+  "entraron": 12,
+  "salieron": 8,
+  "con_marco": 14994,
+  "muestra": [
+   "DOR-ROP135-EUR3",
+   "4896 PG NE BORD",
+   "BORC1.8NE-J",
+   "S25UL-512WHTSIL",
+   "LMA1220WDGBB0",
+   "UN43M70HAGXPE",
+   "JBLPB330BLKAM",
+   "LMA5120WDGBB0",
+   "LMA7120WDGBB0",
+   "LMA9120WDGBB0"
+  ]
+ },
+ {
   "cuando": "2026-12-31T16:35:32.269Z",
   "ti_modificado": "2026-12-31T15:16:00.000Z",
   "ti_via": "directo",
@@ -1899,13 +1921,6 @@
  },
  {
   "cuando": "2026-12-29T14:35:30.490Z",
-  "ti_modificado": "2026-12-29T05:25:13.000Z",
-  "ti_via": "directo",
-  "productos": 15776,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T14:20:32.382Z",
   "ti_modificado": "2026-12-29T05:25:13.000Z",
   "ti_via": "directo",
   "productos": 15776,
