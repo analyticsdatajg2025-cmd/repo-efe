@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T00:35:32.044Z",
+  "ti_modificado": "2026-12-30T23:41:06.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T00:20:25.358Z",
   "ti_modificado": "2026-12-30T23:41:06.000Z",
   "ti_via": "directo",
@@ -1906,28 +1913,5 @@
   "ti_via": "directo",
   "productos": 15792,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T21:50:31.048Z",
-  "ti_modificado": "2026-12-28T21:39:49.000Z",
-  "ti_via": "directo",
-  "productos": 15792,
-  "cambios": 11,
-  "entraron": 1,
-  "salieron": 8,
-  "con_marco": 15790,
-  "muestra": [
-   "RS60T5200B1",
-   "LS51BPP",
-   "ERS432HBWD",
-   "CO99BINV-M",
-   "RI-795DNI",
-   "CH50PLUS",
-   "MI120SINV-M",
-   "85P8L",
-   "UN75U8000HGXPE",
-   "HYLED6005QG",
-   "RS40H53WAFPE"
-  ]
  }
 ]
