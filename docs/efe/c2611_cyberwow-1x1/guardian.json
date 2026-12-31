@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T05:20:29.013Z",
+  "ti_modificado": "2026-12-31T04:24:17.000Z",
+  "ti_via": "directo",
+  "productos": 14995,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T05:05:30.783Z",
   "ti_modificado": "2026-12-31T04:24:17.000Z",
   "ti_via": "directo",
@@ -1880,12 +1887,5 @@
   "muestra": [
    "RT38DG6730B1PE"
   ]
- },
- {
-  "cuando": "2026-12-29T03:20:30.214Z",
-  "ti_modificado": "2026-12-29T02:16:40.000Z",
-  "ti_via": "directo",
-  "productos": 15778,
-  "cambios": 0
  }
 ]
