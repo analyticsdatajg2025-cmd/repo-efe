@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T00:20:25.358Z",
+  "ti_modificado": "2026-12-30T23:41:06.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T00:05:33.540Z",
   "ti_modificado": "2026-12-30T23:41:06.000Z",
   "ti_via": "directo",
@@ -1922,12 +1929,5 @@
    "HYLED6005QG",
    "RS40H53WAFPE"
   ]
- },
- {
-  "cuando": "2026-12-28T21:35:35.687Z",
-  "ti_modificado": "2026-12-28T20:33:16.000Z",
-  "ti_via": "directo",
-  "productos": 15799,
-  "cambios": 0
  }
 ]
