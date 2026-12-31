@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2026-12-31T05:35:31.363Z",
+  "ti_modificado": "2026-12-31T05:32:03.000Z",
+  "ti_via": "directo",
+  "productos": 15000,
+  "cambios": 29,
+  "entraron": 7,
+  "salieron": 2,
+  "con_marco": 14968,
+  "muestra": [
+   "RE2106800003",
+   "RE2106100004",
+   "RE2106100013",
+   "RE2106100012",
+   "RE2106300003",
+   "RE2107000001",
+   "RE2106200010",
+   "RE2106210001",
+   "RE2106200011",
+   "RE2106000007",
+   "RE2105120099",
+   "RE2106100009",
+   "RE2107300002",
+   "RE2106700011",
+   "RE2106600002",
+   "15665 NE BORD",
+   "CATALUNA",
+   "ERD090G2HWB",
+   "RE2106100003",
+   "P210040001"
+  ]
+ },
+ {
   "cuando": "2026-12-31T05:20:29.013Z",
   "ti_modificado": "2026-12-31T04:24:17.000Z",
   "ti_via": "directo",
@@ -1874,18 +1906,5 @@
   "ti_via": "directo",
   "productos": 15776,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T03:35:29.142Z",
-  "ti_modificado": "2026-12-29T03:25:28.000Z",
-  "ti_via": "directo",
-  "productos": 15776,
-  "cambios": 1,
-  "entraron": 0,
-  "salieron": 2,
-  "con_marco": 15776,
-  "muestra": [
-   "RT38DG6730B1PE"
-  ]
  }
 ]
