@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-31T21:20:30.538Z",
+  "ti_modificado": "2026-12-31T21:19:24.000Z",
+  "ti_via": "directo",
+  "productos": 15007,
+  "cambios": 2,
+  "entraron": 3,
+  "salieron": 1,
+  "con_marco": 15004,
+  "muestra": [
+   "DUL93CA50V",
+   "CH50PLUS"
+  ]
+ },
+ {
   "cuando": "2026-12-31T21:05:31.381Z",
   "ti_modificado": "2026-12-31T20:35:35.000Z",
   "ti_via": "directo",
@@ -1818,13 +1832,6 @@
  },
  {
   "cuando": "2026-12-29T19:20:36.773Z",
-  "ti_modificado": "2026-12-29T18:46:34.000Z",
-  "ti_via": "directo",
-  "productos": 15792,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T19:05:29.921Z",
   "ti_modificado": "2026-12-29T18:46:34.000Z",
   "ti_via": "directo",
   "productos": 15792,
