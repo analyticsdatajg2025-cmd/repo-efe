@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2026-12-31T20:50:25.558Z",
+  "ti_modificado": "2026-12-31T20:35:35.000Z",
+  "ti_via": "directo",
+  "productos": 15005,
+  "cambios": 2,
+  "entraron": 7,
+  "salieron": 2,
+  "con_marco": 14998,
+  "muestra": [
+   "15665 NE BORD",
+   "PARMA"
+  ]
+ },
+ {
   "cuando": "2026-12-31T20:35:28.069Z",
   "ti_modificado": "2026-12-31T19:39:05.000Z",
   "ti_via": "directo",
@@ -1833,12 +1847,5 @@
    "NF-001-B BORD",
    "GS44SPY"
   ]
- },
- {
-  "cuando": "2026-12-29T18:35:33.086Z",
-  "ti_modificado": "2026-12-29T17:33:51.000Z",
-  "ti_via": "directo",
-  "productos": 15791,
-  "cambios": 0
  }
 ]
