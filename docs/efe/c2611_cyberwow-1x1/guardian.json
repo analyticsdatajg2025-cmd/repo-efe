@@ -1,5 +1,24 @@
 [
  {
+  "cuando": "2026-12-31T01:50:31.183Z",
+  "ti_modificado": "2026-12-31T01:37:02.000Z",
+  "ti_via": "directo",
+  "productos": 15003,
+  "cambios": 7,
+  "entraron": 3,
+  "salieron": 6,
+  "con_marco": 15000,
+  "muestra": [
+   "FSM370P",
+   "IVA13",
+   "15752 PGNE BORD",
+   "55U65",
+   "CX-HV1.7V",
+   "UN75U8000HGXPE",
+   "OLED65C6PSA"
+  ]
+ },
+ {
   "cuando": "2026-12-31T01:35:30.199Z",
   "ti_modificado": "2026-12-30T23:41:06.000Z",
   "ti_via": "directo",
@@ -1881,12 +1900,5 @@
    "CO99BINV-M",
    "CH50PLUS"
   ]
- },
- {
-  "cuando": "2026-12-28T23:20:51.829Z",
-  "ti_modificado": "2026-12-28T22:29:25.000Z",
-  "ti_via": "directo",
-  "productos": 15794,
-  "cambios": 0
  }
 ]
