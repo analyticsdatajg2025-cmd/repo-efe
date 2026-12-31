@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T04:20:48.336Z",
+  "ti_modificado": "2026-12-31T03:30:04.000Z",
+  "ti_via": "directo",
+  "productos": 14994,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T04:05:44.610Z",
   "ti_modificado": "2026-12-31T03:30:04.000Z",
   "ti_via": "directo",
@@ -1874,19 +1881,5 @@
   "ti_via": "directo",
   "productos": 15778,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T02:20:41.499Z",
-  "ti_modificado": "2026-12-29T02:16:40.000Z",
-  "ti_via": "directo",
-  "productos": 15778,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 5,
-  "con_marco": 15778,
-  "muestra": [
-   "HYLED5025QG",
-   "5109CAEG"
-  ]
  }
 ]
