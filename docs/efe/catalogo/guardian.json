@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T10:25:04.691Z",
+  "ti_modificado": "2026-12-31T07:45:51.000Z",
+  "ti_via": "nube",
+  "productos": 14999,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T10:21:24.201Z",
   "ti_modificado": "2026-12-31T07:45:51.000Z",
   "ti_via": "nube",
@@ -1516,12 +1523,5 @@
    "ch10plus",
    "th-35pf"
   ]
- },
- {
-  "cuando": "2026-12-29T07:50:36.520Z",
-  "ti_modificado": "2026-12-28T23:47:30.000Z",
-  "ti_via": "directo",
-  "productos": 15787,
-  "cambios": 0
  }
 ]
