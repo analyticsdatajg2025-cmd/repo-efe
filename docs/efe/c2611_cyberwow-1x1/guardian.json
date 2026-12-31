@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2026-12-31T23:20:24.694Z",
+  "ti_modificado": "2026-12-31T23:16:05.000Z",
+  "ti_via": "directo",
+  "productos": 15007,
+  "cambios": 1,
+  "entraron": 1,
+  "salieron": 0,
+  "con_marco": 15006,
+  "muestra": [
+   "EFH30S2P5AW"
+  ]
+ },
+ {
   "cuando": "2026-12-31T23:05:27.955Z",
   "ti_modificado": "2026-12-31T22:34:44.000Z",
   "ti_via": "directo",
@@ -1803,36 +1816,5 @@
   "ti_via": "directo",
   "productos": 15786,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T20:50:29.443Z",
-  "ti_modificado": "2026-12-29T20:41:17.000Z",
-  "ti_via": "directo",
-  "productos": 15786,
-  "cambios": 19,
-  "entraron": 2,
-  "salieron": 2,
-  "con_marco": 15784,
-  "muestra": [
-   "WF2630",
-   "LG-360 LED",
-   "15665 NE BORD",
-   "FS1645P",
-   "LS51BPP",
-   "GS51MPD",
-   "RI-439I",
-   "ERS432HBWD",
-   "CH10PLUS",
-   "JBLCHARGE6REDAM",
-   "BOLIC0.5/400",
-   "RI-795DI",
-   "RX511PLUS",
-   "CO142BINV-M",
-   "CX527N_PLUS",
-   "PE9160240A",
-   "PULSARN125FI/NM",
-   "RS40H53WAFPE",
-   "POWER9000"
-  ]
  }
 ]
