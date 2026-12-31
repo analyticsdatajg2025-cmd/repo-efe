@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T02:05:40.539Z",
+  "ti_modificado": "2026-12-31T01:37:02.000Z",
+  "ti_via": "directo",
+  "productos": 15003,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T01:50:31.183Z",
   "ti_modificado": "2026-12-31T01:37:02.000Z",
   "ti_via": "directo",
@@ -1875,30 +1882,5 @@
   "ti_via": "directo",
   "productos": 15792,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-28T23:35:37.974Z",
-  "ti_modificado": "2026-12-28T23:33:05.000Z",
-  "ti_via": "directo",
-  "productos": 15792,
-  "cambios": 13,
-  "entraron": 5,
-  "salieron": 7,
-  "con_marco": 15781,
-  "muestra": [
-   "MTB-26-NGR/GRIS",
-   "MTB-26-NGR/ROJ",
-   "MTB275AZL/NGR",
-   "MTB275NGR/GRIS",
-   "WF2630",
-   "FSM370P",
-   "TF2905",
-   "FS1645P",
-   "CBXT-PASTKSICJ3",
-   "GALES-CMA32",
-   "ERS432HBWD",
-   "CO99BINV-M",
-   "CH50PLUS"
-  ]
  }
 ]

@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T02:05:42.956Z",
+  "ti_modificado": "2026-12-31T00:13:01.000Z",
+  "ti_via": "directo",
+  "productos": 15005,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T01:50:33.141Z",
   "ti_modificado": "2026-12-31T00:13:01.000Z",
   "ti_via": "directo",
@@ -1516,12 +1523,5 @@
    "cbxt-rop135-cj2",
    "dor-ropksi-eur1"
   ]
- },
- {
-  "cuando": "2026-12-28T23:35:41.072Z",
-  "ti_modificado": "2026-12-28T07:46:23.000Z",
-  "ti_via": "directo",
-  "productos": 16166,
-  "cambios": 0
  }
 ]
