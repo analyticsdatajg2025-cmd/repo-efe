@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2026-12-31T21:05:31.381Z",
+  "ti_modificado": "2026-12-31T20:35:35.000Z",
+  "ti_via": "directo",
+  "productos": 15005,
+  "cambios": 0
+ },
+ {
   "cuando": "2026-12-31T20:50:25.558Z",
   "ti_modificado": "2026-12-31T20:35:35.000Z",
   "ti_via": "directo",
@@ -1822,30 +1829,5 @@
   "ti_via": "directo",
   "productos": 15792,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T18:50:30.190Z",
-  "ti_modificado": "2026-12-29T18:46:34.000Z",
-  "ti_via": "directo",
-  "productos": 15792,
-  "cambios": 13,
-  "entraron": 3,
-  "salieron": 2,
-  "con_marco": 15789,
-  "muestra": [
-   "EWIW13F2USVG",
-   "RI-389DI",
-   "RI-359I",
-   "ERS432HBWD",
-   "CKSTRCB10DFBLK",
-   "CX-HV1.7IX",
-   "A7PROBLACK",
-   "17TBLACKBUNDLE",
-   "CX-AF6DIG",
-   "GT29WPY",
-   "CFI-2115A",
-   "NF-001-B BORD",
-   "GS44SPY"
-  ]
  }
 ]
