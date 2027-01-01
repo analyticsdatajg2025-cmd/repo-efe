@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T06:50:23.977Z",
+  "ti_modificado": "2027-01-01T05:15:01.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T06:35:27.144Z",
   "ti_modificado": "2027-01-01T05:15:01.000Z",
   "ti_via": "directo",
@@ -1742,12 +1749,5 @@
    "RE180LFS-H",
    "CH45PLUS"
   ]
- },
- {
-  "cuando": "2026-12-30T05:20:28.139Z",
-  "ti_modificado": "2026-12-30T04:26:13.000Z",
-  "ti_via": "directo",
-  "productos": 15761,
-  "cambios": 0
  }
 ]
