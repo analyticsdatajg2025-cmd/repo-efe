@@ -1,5 +1,16 @@
 [
  {
+  "cuando": "2027-01-01T20:18:52.646Z",
+  "ti_modificado": "2027-01-01T20:15:52.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15002,
+  "muestra": []
+ },
+ {
   "cuando": "2027-01-01T20:05:23.059Z",
   "ti_modificado": "2027-01-01T19:14:29.000Z",
   "ti_via": "directo",
@@ -1707,12 +1718,5 @@
    "P29525457",
    "POWER7000"
   ]
- },
- {
-  "cuando": "2026-12-30T19:20:31.770Z",
-  "ti_modificado": "2026-12-30T18:46:29.000Z",
-  "ti_via": "directo",
-  "productos": 15144,
-  "cambios": 0
  }
 ]
