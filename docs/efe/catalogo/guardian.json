@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2027-01-01T00:05:26.695Z",
+  "ti_modificado": "2027-01-01T00:00:01.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 39,
+  "entraron": 36,
+  "salieron": 31,
+  "con_marco": 14964,
+  "muestra": [
+   "dor-rop135-eur3",
+   "cei-902crp",
+   "blst3ar2g053",
+   "co36159",
+   "bo120dm",
+   "15665 ne bord",
+   "co250b-m",
+   "co360b-m",
+   "dul93ca50v",
+   "blstkagrpb053",
+   "gt33wpp",
+   "erd090g2hwb",
+   "250+4119",
+   "s1663 ne bord",
+   "ers432hbwd",
+   "wa80f17s8bpe",
+   "wf90f25adspe",
+   "typecbbrown",
+   "lma1220wdgbb0",
+   "ch50plus"
+  ]
+ },
+ {
   "cuando": "2026-12-31T23:50:31.008Z",
   "ti_modificado": "2026-12-31T07:45:51.000Z",
   "ti_via": "directo",
@@ -1487,13 +1519,6 @@
  },
  {
   "cuando": "2026-12-29T21:50:36.565Z",
-  "ti_modificado": "2026-12-29T07:58:01.000Z",
-  "ti_via": "directo",
-  "productos": 15787,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-29T21:35:36.597Z",
   "ti_modificado": "2026-12-29T07:58:01.000Z",
   "ti_via": "directo",
   "productos": 15787,
