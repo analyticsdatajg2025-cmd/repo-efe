@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T14:50:24.735Z",
+  "ti_modificado": "2027-01-01T14:24:17.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T14:35:27.162Z",
   "ti_modificado": "2027-01-01T14:24:17.000Z",
   "ti_via": "directo",
@@ -1753,12 +1760,5 @@
    "CX527N_PLUS",
    "CX-AF6DIG"
   ]
- },
- {
-  "cuando": "2026-12-30T13:50:31.492Z",
-  "ti_modificado": "2026-12-30T05:21:13.000Z",
-  "ti_via": "directo",
-  "productos": 15765,
-  "cambios": 0
  }
 ]
