@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T19:36:11.210Z",
+  "ti_modificado": "2027-01-01T19:14:29.000Z",
+  "ti_via": "nube",
+  "productos": 15003,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T19:20:27.879Z",
   "ti_modificado": "2027-01-01T19:14:29.000Z",
   "ti_via": "directo",
@@ -1729,12 +1736,5 @@
    "RS40H53WAFPE",
    "GB30MPM"
   ]
- },
- {
-  "cuando": "2026-12-30T18:35:34.151Z",
-  "ti_modificado": "2026-12-30T17:27:16.000Z",
-  "ti_via": "directo",
-  "productos": 15147,
-  "cambios": 0
  }
 ]
