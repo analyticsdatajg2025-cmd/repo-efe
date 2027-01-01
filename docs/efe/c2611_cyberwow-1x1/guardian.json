@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T22:05:46.971Z",
+  "ti_modificado": "2027-01-01T21:15:06.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T21:50:24.490Z",
   "ti_modificado": "2027-01-01T21:15:06.000Z",
   "ti_via": "directo",
@@ -1690,24 +1697,5 @@
   "ti_via": "directo",
   "productos": 15133,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-30T21:05:31.096Z",
-  "ti_modificado": "2026-12-30T20:58:43.000Z",
-  "ti_via": "directo",
-  "productos": 15133,
-  "cambios": 7,
-  "entraron": 4,
-  "salieron": 12,
-  "con_marco": 15126,
-  "muestra": [
-   "CO250B-M",
-   "GT33WPP",
-   "BL-600",
-   "CFI-2115A",
-   "HYLED5534FQG",
-   "HYLED6514QMG",
-   "HYLED7008QR"
-  ]
  }
 ]
