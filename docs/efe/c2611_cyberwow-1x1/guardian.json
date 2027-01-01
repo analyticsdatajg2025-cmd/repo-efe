@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2027-01-01T00:50:28.458Z",
+  "ti_modificado": "2027-01-01T00:41:52.000Z",
+  "ti_via": "directo",
+  "productos": 15003,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 4,
+  "con_marco": 15003,
+  "muestra": [
+   "75NU830BPSA"
+  ]
+ },
+ {
   "cuando": "2027-01-01T00:35:25.202Z",
   "ti_modificado": "2026-12-31T23:16:05.000Z",
   "ti_via": "directo",
@@ -1763,33 +1776,5 @@
   "ti_via": "nube",
   "productos": 15775,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T22:36:08.607Z",
-  "ti_modificado": "2026-12-29T22:30:04.000Z",
-  "ti_via": "nube",
-  "productos": 15775,
-  "cambios": 16,
-  "entraron": 3,
-  "salieron": 14,
-  "con_marco": 15765,
-  "muestra": [
-   "CKSTSM3892053",
-   "RI-359I",
-   "UN55U8000FGXPE",
-   "PE9220780A",
-   "CKSTRC10DFSKE",
-   "SM-A075MZKALTP",
-   "RX511PLUS",
-   "CX-PL CER",
-   "WX16TL",
-   "SM-A576BDBNLTP",
-   "EFH20S2P5AB",
-   "PE9120980A",
-   "MJXN4LZ/A",
-   "MJXQ4LZ/A",
-   "MJXP4LZ/A",
-   "QN65Q6FAAGJC"
-  ]
  }
 ]
