@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T21:50:24.490Z",
+  "ti_modificado": "2027-01-01T21:15:06.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T21:35:28.336Z",
   "ti_modificado": "2027-01-01T21:15:06.000Z",
   "ti_via": "directo",
@@ -1702,12 +1709,5 @@
    "HYLED6514QMG",
    "HYLED7008QR"
   ]
- },
- {
-  "cuando": "2026-12-30T20:50:32.018Z",
-  "ti_modificado": "2026-12-30T19:31:58.000Z",
-  "ti_via": "directo",
-  "productos": 15141,
-  "cambios": 0
  }
 ]
