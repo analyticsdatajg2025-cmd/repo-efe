@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2027-01-01T05:20:27.917Z",
+  "ti_modificado": "2027-01-01T05:15:01.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 2606,
+  "entraron": 2,
+  "salieron": 0,
+  "con_marco": 12400,
+  "muestra": [
+   "VSV-680",
+   "RC15N",
+   "OFR11AO",
+   "FR151120",
+   "FR151119",
+   "FR151116",
+   "FR910131",
+   "FR910130",
+   "CWM 3876",
+   "CLB 7210",
+   "CLR 6104",
+   "CISNE1908",
+   "CISNE1919",
+   "CISNE1552",
+   "CISNE1904",
+   "CISNE1531",
+   "CISNE1903",
+   "CISNE1907",
+   "CISNE1905",
+   "CISNE1909"
+  ]
+ },
+ {
   "cuando": "2027-01-01T05:05:25.179Z",
   "ti_modificado": "2027-01-01T04:14:09.000Z",
   "ti_via": "directo",
@@ -1721,13 +1753,6 @@
  },
  {
   "cuando": "2026-12-30T04:05:54.436Z",
-  "ti_modificado": "2026-12-30T03:25:01.000Z",
-  "ti_via": "directo",
-  "productos": 15760,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T03:50:30.061Z",
   "ti_modificado": "2026-12-30T03:25:01.000Z",
   "ti_via": "directo",
   "productos": 15760,
