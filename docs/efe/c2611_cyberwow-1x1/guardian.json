@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T00:35:25.202Z",
+  "ti_modificado": "2026-12-31T23:16:05.000Z",
+  "ti_via": "directo",
+  "productos": 15007,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T00:20:31.297Z",
   "ti_modificado": "2026-12-31T23:16:05.000Z",
   "ti_via": "directo",
@@ -1784,12 +1791,5 @@
    "MJXP4LZ/A",
    "QN65Q6FAAGJC"
   ]
- },
- {
-  "cuando": "2026-12-29T22:20:30.346Z",
-  "ti_modificado": "2026-12-29T21:22:55.000Z",
-  "ti_via": "nube",
-  "productos": 15786,
-  "cambios": 0
  }
 ]
