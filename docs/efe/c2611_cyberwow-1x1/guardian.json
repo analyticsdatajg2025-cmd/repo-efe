@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T01:35:29.801Z",
+  "ti_modificado": "2027-01-01T01:19:56.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T01:20:30.429Z",
   "ti_modificado": "2027-01-01T01:19:56.000Z",
   "ti_via": "directo",
@@ -1751,34 +1758,5 @@
   "ti_via": "nube",
   "productos": 15772,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-29T23:35:27.447Z",
-  "ti_modificado": "2026-12-29T23:30:42.000Z",
-  "ti_via": "directo",
-  "productos": 15772,
-  "cambios": 17,
-  "entraron": 0,
-  "salieron": 3,
-  "con_marco": 15772,
-  "muestra": [
-   "BL4125VN",
-   "HWM070MK",
-   "15665 NE BORD",
-   "15830 NE BORD",
-   "TH-36 P",
-   "V2000 BORD",
-   "WA17CG6441BVPE",
-   "BOLIQ1.5/450-J",
-   "ERS432HBWD",
-   "COMBO IMACO10",
-   "55U65",
-   "HWM100",
-   "TETRACOMBO4",
-   "WT18PBTX",
-   "RS40H53WAFPE",
-   "SIGNAT1TBOLIVIN",
-   "GB30MPM"
-  ]
  }
 ]
