@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T15:05:28.111Z",
+  "ti_modificado": "2027-01-01T14:24:17.000Z",
+  "ti_via": "directo",
+  "productos": 15006,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T14:50:24.735Z",
   "ti_modificado": "2027-01-01T14:24:17.000Z",
   "ti_via": "directo",
@@ -1736,29 +1743,5 @@
   "ti_via": "directo",
   "productos": 15769,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-30T14:05:30.654Z",
-  "ti_modificado": "2026-12-30T14:02:09.000Z",
-  "ti_via": "directo",
-  "productos": 15769,
-  "cambios": 12,
-  "entraron": 6,
-  "salieron": 2,
-  "con_marco": 15754,
-  "muestra": [
-   "RE166FS-H",
-   "CO250B-M",
-   "CO360B-M",
-   "MI50S-M",
-   "EX309-M",
-   "RE190NFI-HA",
-   "SBS511NFI-M",
-   "CAMP-AGH11",
-   "EX416-M",
-   "RE207FS-M",
-   "CX527N_PLUS",
-   "CX-AF6DIG"
-  ]
  }
 ]
