@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T04:20:37.158Z",
+  "ti_modificado": "2027-01-01T04:14:09.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T04:05:25.250Z",
   "ti_modificado": "2027-01-01T03:24:33.000Z",
   "ti_via": "directo",
@@ -1734,19 +1741,5 @@
   "ti_via": "directo",
   "productos": 15762,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-30T02:50:30.264Z",
-  "ti_modificado": "2026-12-30T02:42:32.000Z",
-  "ti_via": "directo",
-  "productos": 15762,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 0,
-  "con_marco": 15762,
-  "muestra": [
-   "HYG1500",
-   "UN55U8000FGXPE"
-  ]
  }
 ]
