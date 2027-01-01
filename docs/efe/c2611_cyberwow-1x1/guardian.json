@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2027-01-01T13:35:24.312Z",
+  "ti_modificado": "2027-01-01T13:22:11.000Z",
+  "ti_via": "directo",
+  "productos": 15007,
+  "cambios": 1588,
+  "entraron": 3,
+  "salieron": 0,
+  "con_marco": 13418,
+  "muestra": [
+   "VSV-680",
+   "RC15N",
+   "OFR11AO",
+   "CWM 3876",
+   "CLB 7210",
+   "CLR 6104",
+   "CWM 3873",
+   "TWM 5791",
+   "CCB 4979",
+   "CDB 4986",
+   "CLB 6084",
+   "VLW 3800",
+   "VCB 5650",
+   "VMB 5991",
+   "VWM 5992",
+   "ZDB 5416",
+   "RH0080040004",
+   "RH0070010005",
+   "RH0070010002",
+   "RH0230050001"
+  ]
+ },
+ {
   "cuando": "2027-01-01T13:20:30.541Z",
   "ti_modificado": "2027-01-01T05:15:01.000Z",
   "ti_via": "directo",
@@ -1720,13 +1752,6 @@
  },
  {
   "cuando": "2026-12-30T12:50:32.966Z",
-  "ti_modificado": "2026-12-30T05:21:13.000Z",
-  "ti_via": "directo",
-  "productos": 15765,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T12:35:35.185Z",
   "ti_modificado": "2026-12-30T05:21:13.000Z",
   "ti_via": "directo",
   "productos": 15765,
