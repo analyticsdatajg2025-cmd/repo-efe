@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T19:50:26.617Z",
+  "ti_modificado": "2027-01-01T19:14:29.000Z",
+  "ti_via": "directo",
+  "productos": 15003,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T19:36:11.210Z",
   "ti_modificado": "2027-01-01T19:14:29.000Z",
   "ti_via": "nube",
@@ -1707,34 +1714,5 @@
   "ti_via": "nube",
   "productos": 15144,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-30T18:50:28.926Z",
-  "ti_modificado": "2026-12-30T18:46:29.000Z",
-  "ti_via": "directo",
-  "productos": 15144,
-  "cambios": 17,
-  "entraron": 3,
-  "salieron": 6,
-  "con_marco": 15140,
-  "muestra": [
-   "MHC-V73D",
-   "GT33WPP",
-   "GS51MPD",
-   "RI-439I",
-   "RF29DB995012PE",
-   "WT3W1823UT",
-   "HMM07PBN",
-   "CO99BINV-M",
-   "MG8H4BE/A",
-   "MI120SINV-M",
-   "ERS53F2P5CB",
-   "UN75U8000HGXPE",
-   "SILLAPL50BL",
-   "FX607VJR-TU303W",
-   "CHMHM290PHLB0",
-   "RS40H53WAFPE",
-   "GB30MPM"
-  ]
  }
 ]
