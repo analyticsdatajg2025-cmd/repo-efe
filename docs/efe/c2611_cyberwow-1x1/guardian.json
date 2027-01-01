@@ -1,5 +1,16 @@
 [
  {
+  "cuando": "2027-01-01T01:20:30.429Z",
+  "ti_modificado": "2027-01-01T01:19:56.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 0,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15002,
+  "muestra": []
+ },
+ {
   "cuando": "2027-01-01T01:05:27.394Z",
   "ti_modificado": "2027-01-01T00:41:52.000Z",
   "ti_via": "directo",
@@ -1769,12 +1780,5 @@
    "SIGNAT1TBOLIVIN",
    "GB30MPM"
   ]
- },
- {
-  "cuando": "2026-12-29T23:20:31.012Z",
-  "ti_modificado": "2026-12-29T22:30:04.000Z",
-  "ti_via": "directo",
-  "productos": 15775,
-  "cambios": 0
  }
 ]
