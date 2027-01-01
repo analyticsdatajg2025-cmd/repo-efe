@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2027-01-01T19:20:27.879Z",
+  "ti_modificado": "2027-01-01T19:14:29.000Z",
+  "ti_via": "directo",
+  "productos": 15003,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 1,
+  "con_marco": 15003,
+  "muestra": [
+   "ZAFR0196PE"
+  ]
+ },
+ {
   "cuando": "2027-01-01T19:05:30.797Z",
   "ti_modificado": "2027-01-01T18:33:38.000Z",
   "ti_via": "directo",
@@ -1719,13 +1732,6 @@
  },
  {
   "cuando": "2026-12-30T18:35:34.151Z",
-  "ti_modificado": "2026-12-30T17:27:16.000Z",
-  "ti_via": "directo",
-  "productos": 15147,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T18:20:31.291Z",
   "ti_modificado": "2026-12-30T17:27:16.000Z",
   "ti_via": "directo",
   "productos": 15147,
