@@ -1,5 +1,37 @@
 [
  {
+  "cuando": "2027-01-01T08:05:43.674Z",
+  "ti_modificado": "2027-01-01T07:58:01.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 2112,
+  "entraron": 3,
+  "salieron": 3,
+  "con_marco": 12897,
+  "muestra": [
+   "fr151120",
+   "fr151119",
+   "fr151116",
+   "fr910131",
+   "fr910130",
+   "cwm 3876",
+   "clb 7210",
+   "clr 6104",
+   "cisne1908",
+   "cisne1919",
+   "cisne1552",
+   "cisne1904",
+   "cisne1531",
+   "cisne1903",
+   "cisne1907",
+   "cisne1905",
+   "cisne1909",
+   "cisne1918",
+   "cisne11510",
+   "cisne1917"
+  ]
+ },
+ {
   "cuando": "2027-01-01T07:50:28.666Z",
   "ti_modificado": "2027-01-01T00:00:01.000Z",
   "ti_via": "directo",
@@ -1487,13 +1519,6 @@
  },
  {
   "cuando": "2026-12-30T06:50:31.852Z",
-  "ti_modificado": "2026-12-29T23:53:13.000Z",
-  "ti_via": "directo",
-  "productos": 15771,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T06:20:31.274Z",
   "ti_modificado": "2026-12-29T23:53:13.000Z",
   "ti_via": "directo",
   "productos": 15771,
