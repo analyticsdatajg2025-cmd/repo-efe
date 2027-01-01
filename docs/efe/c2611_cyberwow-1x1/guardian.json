@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-01T05:50:25.232Z",
+  "ti_modificado": "2027-01-01T05:15:01.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-01T05:35:23.776Z",
   "ti_modificado": "2027-01-01T05:15:01.000Z",
   "ti_via": "directo",
@@ -1750,12 +1757,5 @@
    "32S55",
    "BEE-S-KB5AA"
   ]
- },
- {
-  "cuando": "2026-12-30T04:20:28.814Z",
-  "ti_modificado": "2026-12-30T03:25:01.000Z",
-  "ti_via": "directo",
-  "productos": 15760,
-  "cambios": 0
  }
 ]
