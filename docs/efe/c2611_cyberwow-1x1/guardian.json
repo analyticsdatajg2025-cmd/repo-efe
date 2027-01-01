@@ -1,5 +1,19 @@
 [
  {
+  "cuando": "2027-01-01T03:35:26.986Z",
+  "ti_modificado": "2027-01-01T03:24:33.000Z",
+  "ti_via": "directo",
+  "productos": 15002,
+  "cambios": 2,
+  "entraron": 1,
+  "salieron": 1,
+  "con_marco": 15001,
+  "muestra": [
+   "BO120DM",
+   "S1663 NE BORD"
+  ]
+ },
+ {
   "cuando": "2027-01-01T03:20:26.012Z",
   "ti_modificado": "2027-01-01T02:14:26.000Z",
   "ti_via": "directo",
@@ -1730,13 +1744,6 @@
  },
  {
   "cuando": "2026-12-30T02:05:48.205Z",
-  "ti_modificado": "2026-12-30T01:25:07.000Z",
-  "ti_via": "directo",
-  "productos": 15762,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T01:50:32.180Z",
   "ti_modificado": "2026-12-30T01:25:07.000Z",
   "ti_via": "directo",
   "productos": 15762,
