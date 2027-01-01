@@ -1,5 +1,16 @@
 [
  {
+  "cuando": "2027-01-01T18:35:43.960Z",
+  "ti_modificado": "2027-01-01T18:33:38.000Z",
+  "ti_via": "directo",
+  "productos": 15004,
+  "cambios": 0,
+  "entraron": 0,
+  "salieron": 2,
+  "con_marco": 15004,
+  "muestra": []
+ },
+ {
   "cuando": "2027-01-01T18:20:26.710Z",
   "ti_modificado": "2027-01-01T17:29:34.000Z",
   "ti_via": "directo",
@@ -1719,28 +1730,5 @@
   "ti_via": "directo",
   "productos": 15147,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-30T17:35:30.763Z",
-  "ti_modificado": "2026-12-30T17:27:16.000Z",
-  "ti_via": "directo",
-  "productos": 15147,
-  "cambios": 11,
-  "entraron": 0,
-  "salieron": 624,
-  "con_marco": 15147,
-  "muestra": [
-   "HOG_111",
-   "RT38DG6730B1PE",
-   "CAM_008",
-   "ADA_089",
-   "CAM_112_AMA",
-   "CAM_112_MOR",
-   "HYLED7504QG",
-   "CO360BG-M",
-   "CX527N_PLUS",
-   "UN75U8000HGXPE",
-   "WT18PBTX"
-  ]
  }
 ]
