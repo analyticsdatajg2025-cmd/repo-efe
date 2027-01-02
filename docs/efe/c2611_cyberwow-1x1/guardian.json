@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2027-01-02T02:50:30.545Z",
+  "ti_modificado": "2027-01-02T02:42:54.000Z",
+  "ti_via": "directo",
+  "productos": 14999,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 14999,
+  "muestra": [
+   "CH50PLUS"
+  ]
+ },
+ {
   "cuando": "2027-01-02T02:35:25.393Z",
   "ti_modificado": "2027-01-02T01:24:14.000Z",
   "ti_via": "directo",
@@ -1652,12 +1665,5 @@
    "UN75U8000HGXPE",
    "OLED65C6PSA"
   ]
- },
- {
-  "cuando": "2026-12-31T01:35:30.199Z",
-  "ti_modificado": "2026-12-30T23:41:06.000Z",
-  "ti_via": "directo",
-  "productos": 15006,
-  "cambios": 0
  }
 ]
