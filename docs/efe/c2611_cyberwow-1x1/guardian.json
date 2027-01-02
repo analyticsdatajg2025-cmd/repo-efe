@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T01:05:27.791Z",
+  "ti_modificado": "2027-01-02T00:24:09.000Z",
+  "ti_via": "directo",
+  "productos": 15000,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T00:50:25.822Z",
   "ti_modificado": "2027-01-02T00:24:09.000Z",
   "ti_via": "directo",
@@ -1654,12 +1661,5 @@
   "muestra": [
    "BVSTEM7300-053"
   ]
- },
- {
-  "cuando": "2026-12-30T23:35:29.714Z",
-  "ti_modificado": "2026-12-30T22:38:02.000Z",
-  "ti_via": "directo",
-  "productos": 15047,
-  "cambios": 0
  }
 ]
