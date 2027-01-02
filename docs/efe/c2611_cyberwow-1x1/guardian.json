@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T04:05:24.855Z",
+  "ti_modificado": "2027-01-02T03:25:01.000Z",
+  "ti_via": "directo",
+  "productos": 14997,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T03:50:26.710Z",
   "ti_modificado": "2027-01-02T03:25:01.000Z",
   "ti_via": "directo",
@@ -1645,19 +1652,5 @@
   "ti_via": "directo",
   "productos": 14997,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-31T02:50:30.115Z",
-  "ti_modificado": "2026-12-31T02:39:13.000Z",
-  "ti_via": "directo",
-  "productos": 14997,
-  "cambios": 2,
-  "entraron": 0,
-  "salieron": 6,
-  "con_marco": 14997,
-  "muestra": [
-   "ERD090G2HWB",
-   "MH7032JAS"
-  ]
  }
 ]
