@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T09:06:15.148Z",
+  "ti_modificado": "2027-01-02T07:58:10.000Z",
+  "ti_via": "nube",
+  "productos": 14995,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T08:50:27.506Z",
   "ti_modificado": "2027-01-02T07:58:10.000Z",
   "ti_via": "nube",
@@ -1495,12 +1502,5 @@
    "mh7032jas",
    "re2106100003"
   ]
- },
- {
-  "cuando": "2026-12-31T07:35:51.995Z",
-  "ti_modificado": "2026-12-31T00:13:01.000Z",
-  "ti_via": "directo",
-  "productos": 15005,
-  "cambios": 0
  }
 ]
