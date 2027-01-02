@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T06:05:45.273Z",
+  "ti_modificado": "2027-01-02T05:48:25.000Z",
+  "ti_via": "directo",
+  "productos": 14996,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T05:50:28.931Z",
   "ti_modificado": "2027-01-02T05:48:25.000Z",
   "ti_via": "directo",
@@ -1636,18 +1643,5 @@
   "ti_via": "nube",
   "productos": 14995,
   "cambios": 0
- },
- {
-  "cuando": "2026-12-31T04:35:28.479Z",
-  "ti_modificado": "2026-12-31T04:24:17.000Z",
-  "ti_via": "directo",
-  "productos": 14995,
-  "cambios": 1,
-  "entraron": 1,
-  "salieron": 0,
-  "con_marco": 14994,
-  "muestra": [
-   "5109CAEG"
-  ]
  }
 ]
