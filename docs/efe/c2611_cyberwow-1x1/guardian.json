@@ -1,5 +1,18 @@
 [
  {
+  "cuando": "2027-01-02T00:35:28.008Z",
+  "ti_modificado": "2027-01-02T00:24:09.000Z",
+  "ti_via": "directo",
+  "productos": 15000,
+  "cambios": 1,
+  "entraron": 0,
+  "salieron": 0,
+  "con_marco": 15000,
+  "muestra": [
+   "BD-SETBOWLCE"
+  ]
+ },
+ {
   "cuando": "2027-01-02T00:20:37.962Z",
   "ti_modificado": "2027-01-01T23:13:44.000Z",
   "ti_via": "directo",
@@ -1644,13 +1657,6 @@
  },
  {
   "cuando": "2026-12-30T23:20:30.527Z",
-  "ti_modificado": "2026-12-30T22:38:02.000Z",
-  "ti_via": "directo",
-  "productos": 15047,
-  "cambios": 0
- },
- {
-  "cuando": "2026-12-30T23:05:32.617Z",
   "ti_modificado": "2026-12-30T22:38:02.000Z",
   "ti_via": "directo",
   "productos": 15047,
