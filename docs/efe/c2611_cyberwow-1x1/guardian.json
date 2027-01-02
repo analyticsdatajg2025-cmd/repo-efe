@@ -1,5 +1,12 @@
 [
  {
+  "cuando": "2027-01-02T03:50:26.710Z",
+  "ti_modificado": "2027-01-02T03:25:01.000Z",
+  "ti_via": "directo",
+  "productos": 14997,
+  "cambios": 0
+ },
+ {
   "cuando": "2027-01-02T03:35:34.436Z",
   "ti_modificado": "2027-01-02T03:25:01.000Z",
   "ti_via": "directo",
@@ -1652,12 +1659,5 @@
    "ERD090G2HWB",
    "MH7032JAS"
   ]
- },
- {
-  "cuando": "2026-12-31T02:35:27.417Z",
-  "ti_modificado": "2026-12-31T01:37:02.000Z",
-  "ti_via": "directo",
-  "productos": 15003,
-  "cambios": 0
  }
 ]
